@@ -1,0 +1,257 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "type": "library",
+      "name": "Pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._avif",
+      "type": "library",
+      "name": "PIL._avif",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._avif"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imaging",
+      "type": "library",
+      "name": "PIL._imaging",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imaging"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingcms",
+      "type": "library",
+      "name": "PIL._imagingcms",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingcms"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingft",
+      "type": "library",
+      "name": "PIL._imagingft",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingft"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmath",
+      "type": "library",
+      "name": "PIL._imagingmath",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmath"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmorph",
+      "type": "library",
+      "name": "PIL._imagingmorph",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmorph"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingtk",
+      "type": "library",
+      "name": "PIL._imagingtk",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingtk"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._webp",
+      "type": "library",
+      "name": "PIL._webp",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._webp"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#thirdparty/fribidi-shim",
+      "type": "library",
+      "name": "fribidi-shim",
+      "version": "1.x",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1237c1af420466696635bcbcf5a7738b4662872dae7066df9df28c2e2f8603ea"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:github/python/pythoncapi-compat",
+      "type": "library",
+      "name": "pythoncapi_compat",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "526f4e1a9f41c0dc641e24f723d85fe8b31b80405b6769510d998043907aa513"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@13.0.0#thirdparty/raqm",
+      "type": "library",
+      "name": "raqm",
+      "version": "0.11.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3cb7309f91c5804fd19adc04efdcaf167d26e156f3459844b205b25dedca001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:generic/freetype2",
+      "type": "library",
+      "name": "FreeType",
+      "version": "2.14.3",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/fribidi",
+      "type": "library",
+      "name": "FriBiDi",
+      "version": "1.0.17",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/harfbuzz",
+      "type": "library",
+      "name": "HarfBuzz",
+      "version": "14.5.0",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/libavif",
+      "type": "library",
+      "name": "libavif",
+      "version": "1.4.2",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/libimagequant",
+      "type": "library",
+      "name": "libimagequant",
+      "version": "4.4.1",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/libjpeg",
+      "type": "library",
+      "name": "libjpeg / libjpeg-turbo",
+      "version": "3.2.0"
+    },
+    {
+      "bom-ref": "pkg:generic/libtiff",
+      "type": "library",
+      "name": "libtiff",
+      "version": "4.7.2",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/libwebp",
+      "type": "library",
+      "name": "libwebp",
+      "version": "1.6.0",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/libxcb",
+      "type": "library",
+      "name": "libxcb",
+      "version": "1.17.0",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/littlecms2",
+      "type": "library",
+      "name": "Little CMS 2",
+      "version": "2.19.1",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:generic/openjpeg",
+      "type": "library",
+      "name": "OpenJPEG",
+      "version": "2.5.4",
+      "scope": "optional"
+    },
+    {
+      "bom-ref": "pkg:pypi/pybind11",
+      "type": "library",
+      "name": "pybind11",
+      "scope": "excluded"
+    },
+    {
+      "bom-ref": "pkg:generic/zlib",
+      "type": "library",
+      "name": "zlib",
+      "version": "2.3.3"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/pillow@13.0.0",
+      "dependsOn": [
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._avif",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imaging",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingcms",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingft",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmath",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmorph",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingtk",
+        "pkg:pypi/pillow@13.0.0#c-ext/PIL._webp"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._avif",
+      "dependsOn": [
+        "pkg:generic/libavif"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imaging",
+      "dependsOn": [
+        "pkg:generic/libimagequant",
+        "pkg:generic/libjpeg",
+        "pkg:generic/libtiff",
+        "pkg:generic/libxcb",
+        "pkg:generic/openjpeg",
+        "pkg:generic/zlib"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingcms",
+      "dependsOn": [
+        "pkg:generic/littlecms2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingft",
+      "dependsOn": [
+        "pkg:generic/freetype2",
+        "pkg:generic/fribidi",
+        "pkg:generic/harfbuzz",
+        "pkg:pypi/pillow@13.0.0#thirdparty/fribidi-shim",
+        "pkg:pypi/pillow@13.0.0#thirdparty/raqm"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#c-ext/PIL._webp",
+      "dependsOn": [
+        "pkg:generic/libwebp"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0#thirdparty/raqm",
+      "dependsOn": [
+        "pkg:generic/harfbuzz",
+        "pkg:pypi/pillow@13.0.0#thirdparty/fribidi-shim"
+      ]
+    }
+  ]
+}

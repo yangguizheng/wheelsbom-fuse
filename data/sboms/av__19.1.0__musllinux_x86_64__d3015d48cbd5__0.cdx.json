@@ -1,0 +1,162 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+      "name": "av",
+      "version": "19.1.0",
+      "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+      "name": "av",
+      "version": "19.1.0",
+      "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libbsd@0.12.2-r0#6c628c85a681073c9bc039192a3a0385d73874270879e0f2393f3dac1d6466b7",
+      "name": "libbsd",
+      "version": "0.12.2-r0",
+      "purl": "pkg:apk/alpine/libbsd@0.12.2-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libbz2@1.0.8-r6#ca3eac4e8c0e9331b4c3e06faab3de09bdd636ad2041c4086f72946989c6bb00",
+      "name": "libbz2",
+      "version": "1.0.8-r6",
+      "purl": "pkg:apk/alpine/libbz2@1.0.8-r6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libdrm@2.4.124-r0#cfcfcf6caddd557f339af7612ebaa507280793cd4f1e483fd9e406dbd6096a2d",
+      "name": "libdrm",
+      "version": "2.4.124-r0",
+      "purl": "pkg:apk/alpine/libdrm@2.4.124-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libgcc@14.2.0-r6#933a623c9e323e83b1734e630a342f206999adc096732a3fea9896fa0181ea29",
+      "name": "libgcc",
+      "version": "14.2.0-r6",
+      "purl": "pkg:apk/alpine/libgcc@14.2.0-r6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libmd@1.1.0-r0#eed5c21711d5365f14fcc7a94c818e9ed54a2b9c5ef7089fe181cc0b7a9fb624",
+      "name": "libmd",
+      "version": "1.1.0-r0",
+      "purl": "pkg:apk/alpine/libmd@1.1.0-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libstdc%2B%2B@14.2.0-r6#76f023cbc3d7b369d6008f354e88aa983d13e4bd8f06e4e49a01686039fe1509",
+      "name": "libstdc++",
+      "version": "14.2.0-r6",
+      "purl": "pkg:apk/alpine/libstdc%2B%2B@14.2.0-r6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxau@1.0.12-r0#a2ad8dc19fd609ccd645c295a974eaf3fb1fc5cdf6ffe6849a8380197609cbe1",
+      "name": "libxau",
+      "version": "1.0.12-r0",
+      "purl": "pkg:apk/alpine/libxau@1.0.12-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxcb@1.17.0-r0#049ed15f56c77005536f793e81601e1b954f66f86b5d38ac2785f808b2ae1dee",
+      "name": "libxcb",
+      "version": "1.17.0-r0",
+      "purl": "pkg:apk/alpine/libxcb@1.17.0-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxcb@1.17.0-r0#60db57babe8d2907566cffbfae7a19ee8391d37ef9c8a8532d7cee6288b97927",
+      "name": "libxcb",
+      "version": "1.17.0-r0",
+      "purl": "pkg:apk/alpine/libxcb@1.17.0-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxcb@1.17.0-r0#64b6ad5bd608454b515ec8a878a1049e9954c3b0883ddc25ed33d8fc52de1a8b",
+      "name": "libxcb",
+      "version": "1.17.0-r0",
+      "purl": "pkg:apk/alpine/libxcb@1.17.0-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxcb@1.17.0-r0#7996c70482bc9e681361d8f7f16a603c8ff6b0caa321dea9a1f338c18cf1882a",
+      "name": "libxcb",
+      "version": "1.17.0-r0",
+      "purl": "pkg:apk/alpine/libxcb@1.17.0-r0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:apk/alpine/libxdmcp@1.1.5-r1#e0c5661ae5bd7819b82d96c62104e4d70da25f507dd7b39de6d67a05088df152",
+      "name": "libxdmcp",
+      "version": "1.1.5-r1",
+      "purl": "pkg:apk/alpine/libxdmcp@1.1.5-r1"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+      "dependsOn": [
+        "pkg:apk/alpine/libbsd@0.12.2-r0#6c628c85a681073c9bc039192a3a0385d73874270879e0f2393f3dac1d6466b7",
+        "pkg:apk/alpine/libbz2@1.0.8-r6#ca3eac4e8c0e9331b4c3e06faab3de09bdd636ad2041c4086f72946989c6bb00",
+        "pkg:apk/alpine/libdrm@2.4.124-r0#cfcfcf6caddd557f339af7612ebaa507280793cd4f1e483fd9e406dbd6096a2d",
+        "pkg:apk/alpine/libgcc@14.2.0-r6#933a623c9e323e83b1734e630a342f206999adc096732a3fea9896fa0181ea29",
+        "pkg:apk/alpine/libmd@1.1.0-r0#eed5c21711d5365f14fcc7a94c818e9ed54a2b9c5ef7089fe181cc0b7a9fb624",
+        "pkg:apk/alpine/libstdc%2B%2B@14.2.0-r6#76f023cbc3d7b369d6008f354e88aa983d13e4bd8f06e4e49a01686039fe1509",
+        "pkg:apk/alpine/libxau@1.0.12-r0#a2ad8dc19fd609ccd645c295a974eaf3fb1fc5cdf6ffe6849a8380197609cbe1",
+        "pkg:apk/alpine/libxcb@1.17.0-r0#049ed15f56c77005536f793e81601e1b954f66f86b5d38ac2785f808b2ae1dee",
+        "pkg:apk/alpine/libxcb@1.17.0-r0#60db57babe8d2907566cffbfae7a19ee8391d37ef9c8a8532d7cee6288b97927",
+        "pkg:apk/alpine/libxcb@1.17.0-r0#64b6ad5bd608454b515ec8a878a1049e9954c3b0883ddc25ed33d8fc52de1a8b",
+        "pkg:apk/alpine/libxcb@1.17.0-r0#7996c70482bc9e681361d8f7f16a603c8ff6b0caa321dea9a1f338c18cf1882a",
+        "pkg:apk/alpine/libxdmcp@1.1.5-r1#e0c5661ae5bd7819b82d96c62104e4d70da25f507dd7b39de6d67a05088df152"
+      ]
+    },
+    {
+      "ref": "pkg:apk/alpine/libbsd@0.12.2-r0#6c628c85a681073c9bc039192a3a0385d73874270879e0f2393f3dac1d6466b7"
+    },
+    {
+      "ref": "pkg:apk/alpine/libbz2@1.0.8-r6#ca3eac4e8c0e9331b4c3e06faab3de09bdd636ad2041c4086f72946989c6bb00"
+    },
+    {
+      "ref": "pkg:apk/alpine/libdrm@2.4.124-r0#cfcfcf6caddd557f339af7612ebaa507280793cd4f1e483fd9e406dbd6096a2d"
+    },
+    {
+      "ref": "pkg:apk/alpine/libgcc@14.2.0-r6#933a623c9e323e83b1734e630a342f206999adc096732a3fea9896fa0181ea29"
+    },
+    {
+      "ref": "pkg:apk/alpine/libmd@1.1.0-r0#eed5c21711d5365f14fcc7a94c818e9ed54a2b9c5ef7089fe181cc0b7a9fb624"
+    },
+    {
+      "ref": "pkg:apk/alpine/libstdc%2B%2B@14.2.0-r6#76f023cbc3d7b369d6008f354e88aa983d13e4bd8f06e4e49a01686039fe1509"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxau@1.0.12-r0#a2ad8dc19fd609ccd645c295a974eaf3fb1fc5cdf6ffe6849a8380197609cbe1"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxcb@1.17.0-r0#049ed15f56c77005536f793e81601e1b954f66f86b5d38ac2785f808b2ae1dee"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxcb@1.17.0-r0#60db57babe8d2907566cffbfae7a19ee8391d37ef9c8a8532d7cee6288b97927"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxcb@1.17.0-r0#64b6ad5bd608454b515ec8a878a1049e9954c3b0883ddc25ed33d8fc52de1a8b"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxcb@1.17.0-r0#7996c70482bc9e681361d8f7f16a603c8ff6b0caa321dea9a1f338c18cf1882a"
+    },
+    {
+      "ref": "pkg:apk/alpine/libxdmcp@1.1.5-r1#e0c5661ae5bd7819b82d96c62104e4d70da25f507dd7b39de6d67a05088df152"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+/output/
+/build/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+*.pem
+*.key
+.idea/
+.vscode/
+node_modules/
+target/
+*.log

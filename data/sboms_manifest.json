@@ -1,0 +1,3509 @@
+{
+  "packages": [
+    {
+      "package": "cryptography",
+      "version": "51.0.1",
+      "py_abi": "cp311-abi3",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl",
+          "wheel_sha256": "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__macosx_arm64__bd30acaa76c9__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "b788379751cc7c24818ee6115296f483e5133467c2331d0c026f12cd253179e1",
+              "original_bytes": 47079,
+              "doc_sha256": "65a0b37c344328bfe194f70319b6ba166307883963073854ec357d9374b9a7e7",
+              "bytes": 30294
+            },
+            {
+              "file": "cryptography__51.0.1__macosx_arm64__bd30acaa76c9__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "1a95186039523812251fbdb0977392f69130f7a1ff0b980868e8c0a16b6893ba",
+              "original_bytes": 1205,
+              "doc_sha256": "543ce44940cc6529336dfc077bfb7207a22e1c822aa3b2136fd20e945f8e5f9e",
+              "bytes": 895
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "51cc4746ce08b4c6eb6d923e2951e020f4caf4f42a9859a9e24a6fa9ca448536",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__manylinux_aarch64__51cc4746ce08__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "3989430c8d5838c30e2929af6a57ac9281e75c587d2a4d6692613381fd07f7a1",
+              "original_bytes": 46771,
+              "doc_sha256": "b5beedf4b82ce362995de2163b5a6608f9990628e6055cf13921c72f36a0fadb",
+              "bytes": 30546
+            },
+            {
+              "file": "cryptography__51.0.1__manylinux_aarch64__51cc4746ce08__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "dc986d1d55d820dc76237ec2afc63efd1ee61da5c21397487d5ebacbb5928046",
+              "original_bytes": 1207,
+              "doc_sha256": "0edeb16c284aada7ad6af4fd3dfb67de2c689a7d1608686a7b01cac955ad6779",
+              "bytes": 897
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__manylinux_x86_64__aed7bd2c5880__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "1f3f10452633d8a9d6c49b0eb442bdb6573fdaf34f6cf2ea48e94a0db8aff9b7",
+              "original_bytes": 46771,
+              "doc_sha256": "4cefc9e104fd954f07450ecb49fb6c51565ce4d1330a460eda3fecc42ae9d8a2",
+              "bytes": 30546
+            },
+            {
+              "file": "cryptography__51.0.1__manylinux_x86_64__aed7bd2c5880__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c9847aceed62af4c48d9561aada99ceb671c383135723b17bb1107d3440b3f81",
+              "original_bytes": 1206,
+              "doc_sha256": "84ab6e1c2530e839e6d917c7fdacbe17ee63417a1c6d91fb2aed3387ca673fe8",
+              "bytes": 896
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "4378e87a8501905bbc787de83e54bc6e443e414733a761d121f565d6627d75ac",
+          "tools": [
+            "auditwheel",
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__musllinux_aarch64__4378e87a8501__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "969291363efe8522038ba05a48d80562b3278d5ae6132990468776c8a4365f48",
+              "original_bytes": 1321,
+              "doc_sha256": "e9939719489c15ca7edc09a2a22b913a83a33ebd55c0540b95030e38c3611621",
+              "bytes": 1467
+            },
+            {
+              "file": "cryptography__51.0.1__musllinux_aarch64__4378e87a8501__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "5dd3af2bac2f55704beced1fd687b96ae0d38227b230b8d85a62eb01fa528000",
+              "original_bytes": 46771,
+              "doc_sha256": "87682bb7a25f5cadd2039214476b1b6216df31286955568859395ea5d7e77d43",
+              "bytes": 30546
+            },
+            {
+              "file": "cryptography__51.0.1__musllinux_aarch64__4378e87a8501__2.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "43983fd76c66a8b679b1c53fb574c1ca7fe0c50c5b77d181c730cb753e8850fd",
+              "original_bytes": 1207,
+              "doc_sha256": "0edeb16c284aada7ad6af4fd3dfb67de2c689a7d1608686a7b01cac955ad6779",
+              "bytes": 897
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "cd58d026106a02004e3ddb0e4c117ae6dcd84efb2db406d5732e6410580d5dc9",
+          "tools": [
+            "auditwheel",
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__musllinux_x86_64__cd58d026106a__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "9a6bd7e01d180dd65ecd75f4cc2521731a7a860d5af3603f55650203b31bcf0b",
+              "original_bytes": 1288,
+              "doc_sha256": "27087ce75cf565139efee23e2e8ea94d7e10e37f19397610708988ac529bd51e",
+              "bytes": 1434
+            },
+            {
+              "file": "cryptography__51.0.1__musllinux_x86_64__cd58d026106a__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "d0823ad2721d3fdb1feb04066fef3acdce05a483f6a838c5dc4996f3725d3984",
+              "original_bytes": 46771,
+              "doc_sha256": "aa073d980ba890e425092fa7ee854da68b12e69298c1b3f8452191c65d87a1cc",
+              "bytes": 30546
+            },
+            {
+              "file": "cryptography__51.0.1__musllinux_x86_64__cd58d026106a__2.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "271b09768cff5e78f58bd9ea9fc0d222d11988463b1dd6351b2d309990b24fbd",
+              "original_bytes": 1206,
+              "doc_sha256": "84ab6e1c2530e839e6d917c7fdacbe17ee63417a1c6d91fb2aed3387ca673fe8",
+              "bytes": 896
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+          "wheel_sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "cryptography__51.0.1__win_amd64__4cff43c6fde2__0.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "07209067e21905b499e4767ae9b5b4e8088dcca66839f41803a02fa5c6f8f079",
+              "original_bytes": 46715,
+              "doc_sha256": "32136021c75041e6c7a5370fb4cb5e811337beda7192cee9df34d30caa461d99",
+              "bytes": 30294
+            },
+            {
+              "file": "cryptography__51.0.1__win_amd64__4cff43c6fde2__1.cdx.json",
+              "inner_path": "cryptography-51.0.1.dist-info/sboms/sbom.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "1e43e96d167e985cabccdd7fd6dd5f50b02075a4f9758ef7f4b244d0622e90e1",
+              "original_bytes": 1223,
+              "doc_sha256": "2716626b9eba43be98e9c3635633301c98194cce993065412272f4000fa5f2bb",
+              "bytes": 870
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "numpy",
+      "version": "2.5.5",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "numpy-2.5.5-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "4302902ebf82d37f446664757be59db53587822c8b35f16368ca69fe66ec4315",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "numpy__2.5.5__musllinux_aarch64__4302902ebf82__0.cdx.json",
+              "inner_path": "numpy-2.5.5.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "69541aeedf49f86269d812606dfae4cb2bac007d439c5b1062c261c8fc68e9de",
+              "original_bytes": 1659,
+              "doc_sha256": "6da94150fa3c6fcdc0774654d7ce18d0608b15a743e4fa591c429fab081f5bfc",
+              "bytes": 1869
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "numpy-2.5.5-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "3cedc2980b45794a6a2cfee9c8c3a80f04517082cc1d387e4cc895506c481696",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "numpy__2.5.5__musllinux_x86_64__3cedc2980b45__0.cdx.json",
+              "inner_path": "numpy-2.5.5.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "d95cb5d46567f3f486c2bb1b0e3aa6639d5bd191fce7c8b006d0219c94eb3c5b",
+              "original_bytes": 1654,
+              "doc_sha256": "f107599e8b8da62238e9036c526b34006304ffc01a7cc8158e8277ec9b11fa4d",
+              "bytes": 1864
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "scipy",
+      "version": "1.18.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "scipy-1.18.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "d416b16cccfd70fbf62400e84d0bb2f4e6af519a45557f1692c749b37f14b315",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scipy__1.18.1__manylinux_aarch64__d416b16cccfd__0.cdx.json",
+              "inner_path": "scipy-1.18.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "aba24152e3aaf62c8cd7d7b7dc5dea22bf4b456981fd00b95d64c2b5229a68f5",
+              "original_bytes": 1436,
+              "doc_sha256": "8c2df9609c14bb55fbe9e38beb28cbeb2cbe143add09e42b2aa1fc3019257911",
+              "bytes": 1582
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "fdaf5ea890a6183d0565f51a61799d67081bd5b1cf03c5f4b3fd3732108625c9",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scipy__1.18.1__manylinux_x86_64__fdaf5ea890a6__0.cdx.json",
+              "inner_path": "scipy-1.18.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "6947507b8c49bb7110ddf3147c50a5d0b8fb010f61b90c029f3ac081f8003da6",
+              "original_bytes": 1954,
+              "doc_sha256": "a4b7efd7afc8df7c508bfa5404f6c70643d7444f12aa21055bf88b121fdca67a",
+              "bytes": 2164
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "scipy-1.18.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "c825cef2f49e46753726a7181a8e199804a912b29519ada542c6ebc654951899",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scipy__1.18.1__musllinux_aarch64__c825cef2f49e__0.cdx.json",
+              "inner_path": "scipy-1.18.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "45d31d01a677827dc760ef0ba0b9def696296cc5c2a75a5aef5252efa4cb937f",
+              "original_bytes": 2122,
+              "doc_sha256": "a4c80ad02022df926b434b32fc7b3c518839519a76ad4c00dc71512948203bd0",
+              "bytes": 2396
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "scipy-1.18.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "e3b417bf8c2c7c16e8f58ad91db17783ec911ac16e7b50eb6eab6e809b4f5b07",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scipy__1.18.1__musllinux_x86_64__e3b417bf8c2c__0.cdx.json",
+              "inner_path": "scipy-1.18.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7e9a9274ae3917994de81603c13f536a57e948b6cd20a97be0ec59ab44ff3406",
+              "original_bytes": 2568,
+              "doc_sha256": "573482e65114acebb94f36b33b2391ad8a647e9ce3a83ac83b0ffdfd78448abd",
+              "bytes": 2906
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pillow",
+      "version": "13.0.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl",
+          "wheel_sha256": "f11a3c1358bb3c68012a7b1f41b223c3db9f7bfde90b481df028cfe1c3363313",
+          "tools": [
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__macosx_arm64__f11a3c1358bb__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "19b66ca0a4d25cc0200b381ce824c7ea090db61427315e73cfb05dbf1b35c369",
+          "tools": [
+            "auditwheel",
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__manylinux_aarch64__19b66ca0a4d2__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "13b411be01ff6904a25ddb09fa1fb99000c23147fc93713641128b78d0e123f1",
+              "original_bytes": 1368,
+              "doc_sha256": "c1efec03ec91f634295241bfd72fd776576a0d6386213e3306cfb49c6a53226d",
+              "bytes": 1514
+            },
+            {
+              "file": "pillow__13.0.0__manylinux_aarch64__19b66ca0a4d2__1.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+          "tools": [
+            "auditwheel",
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__manylinux_x86_64__5f56499c1a74__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "8267ecfe860ec140d65b7dad60c7951cc139a425de158b14f90a3adadec4eb32",
+              "original_bytes": 1358,
+              "doc_sha256": "f1d92bf86fa1b5e8f5c928907fa910b01714e7d7bec7238fc283682d8a4e9fc1",
+              "bytes": 1504
+            },
+            {
+              "file": "pillow__13.0.0__manylinux_x86_64__5f56499c1a74__1.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "a2a14cd73d5e6c927f644b0110ee81f59c4ef506259ec9183904747f2caacc81",
+          "tools": [
+            "auditwheel",
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__musllinux_aarch64__a2a14cd73d5e__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "bc1292aca239eed517c123ffb408dce5c125bed50ef36a67c729ff3b87d101bc",
+              "original_bytes": 2499,
+              "doc_sha256": "b8e7848beca78b334a797a1b77acf1e5cbc890de881aacb686ab40b4f6e1b3fb",
+              "bytes": 2837
+            },
+            {
+              "file": "pillow__13.0.0__musllinux_aarch64__a2a14cd73d5e__1.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "08b826a9bf1265c76de04a42061d61ea6b109418b7826f28ff1ecdfaa26c5502",
+          "tools": [
+            "auditwheel",
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__musllinux_x86_64__08b826a9bf12__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "f377650ff7ea231d953afbfa7f81e081748d533c71cb8c35f529abfed3698618",
+              "original_bytes": 2494,
+              "doc_sha256": "9080f805d00827f001cfe867bbeef04923ae465fd46cdb3e746e3976773194e0",
+              "bytes": 2832
+            },
+            {
+              "file": "pillow__13.0.0__musllinux_x86_64__08b826a9bf12__1.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42",
+          "tools": [
+            "generate-sbom.py"
+          ],
+          "docs": [
+            {
+              "file": "pillow__13.0.0__win_amd64__9dda0788a993__0.cdx.json",
+              "inner_path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.7",
+              "original_sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44",
+              "original_bytes": 21892,
+              "doc_sha256": "b9a0e4d6e88319098d2e7d95ce2a1adb8beb40477aa2ab629d2ac573c166b0a6",
+              "bytes": 6712
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "psycopg2-binary",
+      "version": "2.9.13",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_x86_64": {
+          "wheel_filename": "psycopg2_binary-2.9.13-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "f04ada42bcd537adbaf8b7f3140237a204e452a88d0c1831cfce69f7d2e59f4e",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg2-binary__2.9.13__manylinux_x86_64__f04ada42bcd5__0.cdx.json",
+              "inner_path": "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7cec79692bf34f945f7182db5cf5c37dec43f05a45542008a1b2cf6271b0d037",
+              "original_bytes": 5207,
+              "doc_sha256": "173fc2832fd07eb5b4a53e587874863dcd8957d22b3e31929e57ba0ae61d23fd",
+              "bytes": 5865
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "psycopg2_binary-2.9.13-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "aa37089795bd9701576edc2eb5849ce77a439eda9dfdfa47857449332cfa5292",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg2-binary__2.9.13__manylinux_aarch64__aa37089795bd__0.cdx.json",
+              "inner_path": "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "4359495afe562604f8e24f7228a9902f1f97aed52e99f6e12e62637ee136a2df",
+              "original_bytes": 6351,
+              "doc_sha256": "b93c36b5e87a126f0fe5bdc2d0991c959bf06726e1d4768b3ada602c30f1c5b5",
+              "bytes": 7137
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "psycopg2_binary-2.9.13-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "3f699a5225094a5c61402984e2fc1eca20e940223e76767c88189efb0c313f69",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg2-binary__2.9.13__musllinux_aarch64__3f699a522509__0.cdx.json",
+              "inner_path": "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "ddcd3c253bb8c512b9f34ebb8267af13d342788e53ba05643b95eeef654e33eb",
+              "original_bytes": 5724,
+              "doc_sha256": "d0a91180517870f9994bde67f4b19ef2e1442be4f3a4f2a6f942f3c285157bdb",
+              "bytes": 6510
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "psycopg2_binary-2.9.13-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "feb7b1856f6ca805cc0e08739858f6cdfed8ce903390126af30343c62899a389",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg2-binary__2.9.13__musllinux_x86_64__feb7b1856f6c__0.cdx.json",
+              "inner_path": "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "054f5385794137c5d44e600a70119d72a97f13ed6c4ca4402157a9b5ddd6cf55",
+              "original_bytes": 5719,
+              "doc_sha256": "ecec3fa9adb004f5bb3fe42b148dd4720cc13368999fcf57ecfe54ec2afe1a8a",
+              "bytes": 6505
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.10",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_x86_64": {
+          "wheel_filename": "psycopg_binary-3.3.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "af0800674809826be11e4889307d910e8a668debbcf0fbbb5e27d815e2ad1595",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg-binary__3.3.10__manylinux_x86_64__af0800674809__0.cdx.json",
+              "inner_path": "psycopg_binary-3.3.10.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "5b38e8c36182a7e92cf1c5624936fef65aa4992e78b5e288861276910bbc7706",
+              "original_bytes": 2434,
+              "doc_sha256": "41fc47280fa0ba8dc7260b8328c100aad959d676a6125063fb9317e28a04814a",
+              "bytes": 2708
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "psycopg_binary-3.3.10-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "53ae3173984643f09f424112f9bda8e43c983cb0aadb87ba810ddcd42956f298",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg-binary__3.3.10__manylinux_aarch64__53ae31739846__0.cdx.json",
+              "inner_path": "psycopg_binary-3.3.10.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "46c7bb5df0d7f8f600a747659c399ca50f6388736311627aa4660d254c3f5c9e",
+              "original_bytes": 2958,
+              "doc_sha256": "58215a9161cc6a7313e49dbfcda4fafa4c02ba8c700147ed0c4ec7349bf5f687",
+              "bytes": 3296
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "psycopg_binary-3.3.10-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "a554c581ff67302fc40186dcadca8a4894afb0711fb128f5075d850c3583bc44",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg-binary__3.3.10__musllinux_aarch64__a554c581ff67__0.cdx.json",
+              "inner_path": "psycopg_binary-3.3.10.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "ef9aaec5a00514de6cdf0f5bdd99dc5c60a3fed728dc0de8a17ea0d35838f6a6",
+              "original_bytes": 5712,
+              "doc_sha256": "0e0a7d1fbd14c0234b4ba6c374c8d24ce02c4a95341317d12c2885b86510b516",
+              "bytes": 6498
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "psycopg_binary-3.3.10-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "8f54014cf8ceab5235109abd90d88e142b3d1b2e4db2ac60de2308332aa4570f",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "psycopg-binary__3.3.10__musllinux_x86_64__8f54014cf8ce__0.cdx.json",
+              "inner_path": "psycopg_binary-3.3.10.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "ba24bd5d0966db6598f6f466a9df72f4fdd34b67ee4c9e3a4a57c067b7b33a65",
+              "original_bytes": 5707,
+              "doc_sha256": "63071468b2b600fdd00d32f33d7c3950fcece165596df6e896d743b196a632c2",
+              "bytes": 6493
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "orjson",
+      "version": "3.13.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+          "wheel_sha256": "64e8f345048d988c8b68d3882e5d41028fca1219a9939b32e4a77be34c8ae8e3",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__macosx_arm64__64e8f345048d__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "18aaf61149af61413c3ba3d764d644dbbd792faf6d6bf902525c7c6550d1f9d0",
+              "original_bytes": 23906,
+              "doc_sha256": "5a36cd35a981c57d9a3388ddb4f4cc21032afbd7ea2c3f4a9e54125795752d51",
+              "bytes": 13464
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "wheel_sha256": "b081f0e7b600ff24513dec4ca75507fa05e904607847e386e8310d5b7b96b6c7",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__manylinux_aarch64__b081f0e7b600__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "a3a3885f266234d48a120e2a07717c0e3889eccf309fc966fd820a30493c93cc",
+              "original_bytes": 23864,
+              "doc_sha256": "c5f18cdae5f2643a496fcf27523b518ea8745deaf1774b380fd539d71d26a046",
+              "bytes": 13482
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "wheel_sha256": "cbed5f4c4b88d94bcc36115f4c3bb3aa25da1563a5c3328aa3acebce2b083040",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__manylinux_x86_64__cbed5f4c4b88__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "cfded40f2eb9a8dff97c5f3d4f72d4c23ba1e7b31442e223cb011d5c1ff5135d",
+              "original_bytes": 23864,
+              "doc_sha256": "c5f18cdae5f2643a496fcf27523b518ea8745deaf1774b380fd539d71d26a046",
+              "bytes": 13482
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "e9b61676116f755126b90e740a9cff36b91562f47ec330056cc88cc3b9f02f4b",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__musllinux_aarch64__e9b61676116f__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "6e83c93479155e73f1f6198b4e3f06fa006515574583643e13f9d2ffb6ae28d0",
+              "original_bytes": 25822,
+              "doc_sha256": "b7d2fee6fe0576cc2d0f921bc3d971d9b93b977b5ee025c5f99008726e0041cc",
+              "bytes": 14643
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "3ef75ed7e81dae34a3649f82df52cd85f9ac839a7d6ec78ab355b33b3b27ef7f",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__musllinux_x86_64__3ef75ed7e81d__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "854452e30def10f9bda86fa6170979fac339b61a67f20b329d381a19e842f569",
+              "original_bytes": 25822,
+              "doc_sha256": "b7d2fee6fe0576cc2d0f921bc3d971d9b93b977b5ee025c5f99008726e0041cc",
+              "bytes": 14643
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "orjson-3.13.0-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "4ee06e53b998c71ce3eb93b86222912fdd9dcced685ac64d4525d36fac338ea4",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "orjson__3.13.0__win_amd64__4ee06e53b998__0.cdx.json",
+              "inner_path": "orjson-3.13.0.dist-info/sboms/orjson.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "bafbe1253ce8e4164cd3bccc16de248d8922dbe60a98ad8ea07b788f8967c858",
+              "original_bytes": 23867,
+              "doc_sha256": "671d18e7d23ba54c0ff7b17ed0ecfd618945c695dff465e5e2ede6fcbba5d4df",
+              "bytes": 13464
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pydantic-core",
+      "version": "2.50.5",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-macosx_11_0_arm64.whl",
+          "wheel_sha256": "639a51931869c0594d8723b2f529c547db1aa33dc9571d001dc205d896170c08",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__macosx_arm64__639a51931869__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f324c2416b53ccbd1e775feff5fb2f35567e3081bd0a1767f71ad36c53e5a2b1",
+              "original_bytes": 122781,
+              "doc_sha256": "08674f6fbec304e1c4b7d24436df6387ece7b894d77976f25a675a7601d5bc6b",
+              "bytes": 73624
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "8bbe282e79dc71b24ba7be284eacf27c8ddff8f26911e2030a0dd123c6aed326",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__manylinux_aarch64__8bbe282e79dc__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "5086b990eae5f1369bfa7335d8854fac35d5443a185c791eeda0f4e431d8c099",
+              "original_bytes": 122778,
+              "doc_sha256": "06e2e595ba856a90f34fbeb08f8ed38ee6ab65e257657f7db77a606150f319c8",
+              "bytes": 73630
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__manylinux_x86_64__cbfde3ad1277__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "12ef350f5dee0f63907f02cef84f60bc867d87a404835d37a1d60c352ce12a91",
+              "original_bytes": 122778,
+              "doc_sha256": "06e2e595ba856a90f34fbeb08f8ed38ee6ab65e257657f7db77a606150f319c8",
+              "bytes": 73630
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "5027c263fbceb821cfb4b385d36d485e19efca1d9adcc4e5bec69c04ca3cdc83",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__musllinux_aarch64__5027c263fbce__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f096789770c9001b361c24deb942719e77abf67646144c2f4a40b002a7dabdee",
+              "original_bytes": 104857,
+              "doc_sha256": "bd874aad1bcbdc57ccb7026331b0fd0df8bf2e0af7ba1d62df714bc65d0df713",
+              "bytes": 63162
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "b9348cfd798b8199d34da5258becf2fc8f5e4e7a3b51da30c34b81b996a07b34",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__musllinux_x86_64__b9348cfd798b__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "d9a27d21f7d3d229eaa008eacdd50e7cc2c53e6f0dde931657de33e7f0d96f1b",
+              "original_bytes": 104857,
+              "doc_sha256": "bd874aad1bcbdc57ccb7026331b0fd0df8bf2e0af7ba1d62df714bc65d0df713",
+              "bytes": 63162
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "pydantic_core-2.50.5-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "d34c0d4dd4a318f2be788a60a972c3a1ed5da0155a7c06d6dd810dc5d60ad704",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pydantic-core__2.50.5__win_amd64__d34c0d4dd4a3__0.cdx.json",
+              "inner_path": "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c76ac11b2e9134c31a44ee4d61d532deb381ca4f0794931ea728711adc62d27f",
+              "original_bytes": 122742,
+              "doc_sha256": "738bb6c2e57aba11376e5cf4ff2d6e52c820c5c84854a4936761bfbfde5d3684",
+              "bytes": 73624
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "bcrypt",
+      "version": "5.1.0",
+      "py_abi": "cp315-abi3.abi3t",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "bcrypt-5.1.0-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "94d3ea7f564708a9f8fe462efd4066c8373a111ee341f1a7ee292f37c7856fce",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "bcrypt__5.1.0__musllinux_aarch64__94d3ea7f5647__0.cdx.json",
+              "inner_path": "bcrypt-5.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "53b2fdb98fea656ff6e73feb3ae35c3272666aacacfe32c97de4b708b37a0974",
+              "original_bytes": 1267,
+              "doc_sha256": "8280515a2835a4ea959db87c781ce732d6e2b3d3ad771f422892d50fc642bc7d",
+              "bytes": 1413
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "bcrypt-5.1.0-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "d497c73675042f02e5efe964001a333f4a914a4dd5aede5917920d3bbfb9bfd9",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "bcrypt__5.1.0__musllinux_x86_64__d497c7367504__0.cdx.json",
+              "inner_path": "bcrypt-5.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "6df23d3c0e5c35c701584301c003ac5697e0ec96caca8466e2f95ab3bb65ca31",
+              "original_bytes": 1234,
+              "doc_sha256": "8aaf0d3f2a5b010fa0fc1a4d02749d6115a910183cc836d97b693493d73d4c4e",
+              "bytes": 1380
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pyarrow",
+      "version": "27.0.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pyarrow-27.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "c722a0ea1b62d3889eb9716e013f34aa1799f2c8ee5eb32660fb09c81ef88203",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyarrow__27.0.0__musllinux_aarch64__c722a0ea1b62__0.cdx.json",
+              "inner_path": "pyarrow-27.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7f077e374bf88c835a6c4ce3400cb22b57de2e617ebaab9beeb0e5f22f7c46f3",
+              "original_bytes": 1695,
+              "doc_sha256": "3e3ac872807931ee6fdc71571f9d25289b6daf07d51c7047c2b9d1803011fda4",
+              "bytes": 1905
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pyarrow-27.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "2d6e8c55330c1edccceab560014636316b9946b9238d2bf7eb0c0a6438a350d1",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyarrow__27.0.0__musllinux_x86_64__2d6e8c55330c__0.cdx.json",
+              "inner_path": "pyarrow-27.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "6e58fa9cd9d9ed007a7d61d1a4c49e9fb2fcf4dbb96a3f224c171afe3989d768",
+              "original_bytes": 1690,
+              "doc_sha256": "ff3653019289a8a59d4044bde09d7267c923bffa88c6c6323767d3384c9366f3",
+              "bytes": 1900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pandas",
+      "version": "3.1.2",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pandas-3.1.2-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "64e8998ae1392527c1967c51955241c90544581073a7bc148a859102686d0084",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pandas__3.1.2__musllinux_aarch64__64e8998ae139__0.cdx.json",
+              "inner_path": "pandas-3.1.2.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "de474f5d89b358cb259af6ccd9e6c37968c371ca8f20967fd778bb0ae8f5bac5",
+              "original_bytes": 1671,
+              "doc_sha256": "a18ae9da732ffa02bc1552ae3255161eca556fe40f5dab10c17bdd92172ee230",
+              "bytes": 1881
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pandas-3.1.2-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "b7aa66ed45f0fcccd0db8db51ac266a198fbfc3f22013c6b19df6137b20608ae",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pandas__3.1.2__musllinux_x86_64__b7aa66ed45f0__0.cdx.json",
+              "inner_path": "pandas-3.1.2.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "e1788fccca131e194d40fa8269cd11973ee8d4b6fa0f3dc48135c4f913b70c8d",
+              "original_bytes": 1666,
+              "doc_sha256": "2ff8097f35a25121bf0213ed651556256f926a12d08ac9f60c99b43303794545",
+              "bytes": 1876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_x86_64": {
+          "wheel_filename": "matplotlib-3.11.2-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "7e5a90f8a707ebb6004a713b1cff091a40cc5df4c7c1cb165e5a505ebc11c292",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "matplotlib__3.11.2__musllinux_x86_64__7e5a90f8a707__0.cdx.json",
+              "inner_path": "matplotlib-3.11.2.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "21e013c256e9e4f8e647043020491053af76fa549cfc0a8052fc02fdb84e69a6",
+              "original_bytes": 1726,
+              "doc_sha256": "e95c564c75841e970871e17c64c800f6c6ff0989fc6bb0e71ee72dc160669d00",
+              "bytes": 1936
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.10.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "scikit_learn-1.10.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "c634e941cec461f9ee020607bf987334215651bcd6d77c2c3215fe03aa7b5bee",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scikit-learn__1.10.0__manylinux_aarch64__c634e941cec4__0.cdx.json",
+              "inner_path": "scikit_learn-1.10.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "36d4dfdf1d68a8bd4f68e01a8bd1c67abc49f203c1c7e15747033af603760476",
+              "original_bytes": 1500,
+              "doc_sha256": "3f355919e6e4d73de6acfa6b4110aceef4cecf3ee53407793da41053c3eb7f95",
+              "bytes": 1646
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "scikit_learn-1.10.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "5fd305166f8215a7ce8a0e2dd98627098328fcf6aaaeb0f012c999e2dc2f9102",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scikit-learn__1.10.0__manylinux_x86_64__5fd305166f82__0.cdx.json",
+              "inner_path": "scikit_learn-1.10.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "1de9bab7f9891b761323771e0de8e6a879a13b46ec766df4c1c51b3c2c3e72b9",
+              "original_bytes": 1490,
+              "doc_sha256": "fe402ee03eaccceb7a3688b6ae49a27198e8e8936bd16f73da6091d260ff5059",
+              "bytes": 1636
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "opencv-python-headless",
+      "version": "5.1.0.95",
+      "py_abi": "cp37-abi3",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "opencv_python_headless-5.1.0.95-cp37-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "58835db7491d6564e816c4fbbedffe72afa3976dc19ccd7439916ec0e534f6c2",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "opencv-python-headless__5.1.0.95__manylinux_aarch64__58835db7491d__0.cdx.json",
+              "inner_path": "opencv_python_headless-5.1.0.95.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "1ccc501c938b7d5ba14184578cfa23609bf1283e3870c630995653ba0dc7cec2",
+              "original_bytes": 2514,
+              "doc_sha256": "3ae6a37e7e3c828378661933669f3e703e96d88764d6eb86a1124afd56460ab8",
+              "bytes": 2788
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "opencv_python_headless-5.1.0.95-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "93cc83677f07791a9d3284bb6b9bbf7c2ffcca05aabcee239e68ca4abaf50aa1",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "opencv-python-headless__5.1.0.95__manylinux_x86_64__93cc83677f07__0.cdx.json",
+              "inner_path": "opencv_python_headless-5.1.0.95.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "2260ec940e25e038f268f9129f11915b98252ee6ba289686f87fe9437fde4c51",
+              "original_bytes": 2970,
+              "doc_sha256": "255eeea7d8bb7d38c9e6c849b234eb22709e5764ed57cfb258c1168bfc4553be",
+              "bytes": 3308
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "shapely",
+      "version": "2.2.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "shapely-2.2.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "17434cb9819c9974c3331333a3b878fa5bf8f85dd69cc3fb7ff5d260f6fbc102",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "shapely__2.2.0__musllinux_aarch64__17434cb9819c__0.cdx.json",
+              "inner_path": "shapely-2.2.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "00d94c4a59db270343ba196566808d01654dcfd7126259d7123dfe165d8b7199",
+              "original_bytes": 1683,
+              "doc_sha256": "11c90b49d765b9a66ed1edb204b40a4622896d5b35e6a73eab4cedfad5780341",
+              "bytes": 1893
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "shapely-2.2.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "b2338ac40e6652c8bfb857936ea9be9a16f43a362c6f67eb3bad741b05fd5683",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "shapely__2.2.0__musllinux_x86_64__b2338ac40e66__0.cdx.json",
+              "inner_path": "shapely-2.2.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "40375497edf87ae51e1c8b69cd6273c04a91bd0a178abb215773e2430c2ba2f0",
+              "original_bytes": 1678,
+              "doc_sha256": "caa349094d227cc25f804f1ef01159a538fe37dadeaf3180bd7d29c1c02792ab",
+              "bytes": 1888
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pyproj",
+      "version": "3.8.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pyproj-3.8.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "0efefc85d3f262d4e5b43d0ffc4ea30e89881ed21feb281b1d1b1294423411ac",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyproj__3.8.0__musllinux_aarch64__0efefc85d3f2__0.cdx.json",
+              "inner_path": "pyproj-3.8.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "91ecb4b91d351c26571f31b400ef9e41bc7bcbb535c5a70a1e4f80fda8718372",
+              "original_bytes": 1671,
+              "doc_sha256": "9345a321c51f74df8ba45182ff313ec222889cd66a7548a9135c221b530038c3",
+              "bytes": 1881
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pyproj-3.8.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "9d7f3526031ba810922b15eeab446667f02af4e78de49141e7f0d4a3c7e10ce1",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyproj__3.8.0__musllinux_x86_64__9d7f3526031b__0.cdx.json",
+              "inner_path": "pyproj-3.8.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "302cfc7306af58d103c0b7a9c94637895546657bcc87ab72a9fd0d1ae5df5aaf",
+              "original_bytes": 1666,
+              "doc_sha256": "53c9e60671a6ff847e94f059eebc744ceff93489b96cbed5917aa1a362473b2d",
+              "bytes": 1876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "netcdf4",
+      "version": "1.7.6",
+      "py_abi": "cp314-cp314t",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "netcdf4-1.7.6-cp314-cp314t-manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "9e5b6dbaaec853b87756ee1499e57933949008e38a2069cc26925914420ba06e",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "netcdf4__1.7.6__manylinux_aarch64__9e5b6dbaaec8__0.cdx.json",
+              "inner_path": "netcdf4-1.7.6.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "faa6a7a50518c8ff895c2aa86ed2a380ae74d28a979c42d49dc665c331d7e788",
+              "original_bytes": 1298,
+              "doc_sha256": "7ddd651474062ed5c4a0f18fd4fd5b47dfb680a133b8023e59b676d103643c54",
+              "bytes": 1444
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "netcdf4-1.7.6-cp314-cp314t-manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "30a2baabf89982786fae13e07ff94fb35d14e4d0b210c373d008d81ceaf75e8d",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "netcdf4__1.7.6__manylinux_x86_64__30a2baabf899__0.cdx.json",
+              "inner_path": "netcdf4-1.7.6.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "903d84376a4229254a85b223662fd73aab9a85f538754908bd3e347e820fa2b8",
+              "original_bytes": 1293,
+              "doc_sha256": "84eb90561c42ce4e3e41729cb89333300e8b9b6fdb88dc5bbf1ae5ccaa89169c",
+              "bytes": 1439
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "tables",
+      "version": "3.11.1",
+      "py_abi": "cp311-abi3",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "tables-3.11.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "56bf6fb9132ead989b7e76695d7613d6d08f071a8019038d6565ba90c66b9f3e",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "tables__3.11.1__manylinux_aarch64__56bf6fb9132e__0.cdx.json",
+              "inner_path": "tables-3.11.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "4e6d850ec5b227ee2a35f4fa8a08b6e032682969e5a1004a6b779f4f5c7f6ca2",
+              "original_bytes": 1513,
+              "doc_sha256": "b332efd9ef57fb7dccd2f26a956a269cfb432d5d68800e76f84e41ed3a5daabd",
+              "bytes": 1659
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "tables-3.11.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "1e78fe190fdeb4afe430b79651bae2a4f341904eb85aa8dbafe5f1caee1c7f67",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "tables__3.11.1__manylinux_x86_64__1e78fe190fde__0.cdx.json",
+              "inner_path": "tables-3.11.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "759a08bd0fd8b9e5eb031acad9d036a7f0870e57339be527b95f25786d7fde9b",
+              "original_bytes": 1498,
+              "doc_sha256": "3c483fddb31a83844ddb125bb10f98f0096cfe8bdd777106e5a59818f56ea472",
+              "bytes": 1644
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "numba",
+      "version": "0.68.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "numba-0.68.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "a4bdbff6ac4ea52a647c758e78403489a1b01a7ee9c2977c92f931c10802c078",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "numba__0.68.1__manylinux_aarch64__a4bdbff6ac4e__0.cdx.json",
+              "inner_path": "numba-0.68.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "660f674abf4f0ea9cf9ae4b3159a3f9cb0e2a89df83d85cb103ecbc717fc8138",
+              "original_bytes": 1416,
+              "doc_sha256": "49ae6a936336911900c628d70bb2e7893a394d9ade02821611a6a59f965d8524",
+              "bytes": 1562
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "numba-0.68.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "4d1b544f37fc237d16698a4266bb3d5b3c40ec8aa4c925a191ff09ec6d115310",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "numba__0.68.1__manylinux_x86_64__4d1b544f37fc__0.cdx.json",
+              "inner_path": "numba-0.68.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "f6886105329c280dfb2629eb00b65e808338252384248b4713e83c4c7fdeb18e",
+              "original_bytes": 1406,
+              "doc_sha256": "c6b14cd3a402f802715c620a5c96747b163f8df278e9ca937a819692dcda6487",
+              "bytes": 1552
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "ujson",
+      "version": "6.1.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "ujson-6.1.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "05c620e807139a8996a29d840bbf78b57d2f086ef1b140c0b4061f6beebace56",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "ujson__6.1.0__musllinux_aarch64__05c620e80713__0.cdx.json",
+              "inner_path": "ujson-6.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7a499fe824df87ca81b7a9b276819bb3409669c6f347060021be8de3cadf8da7",
+              "original_bytes": 1659,
+              "doc_sha256": "45615a25f91a060bca0cc43c4d7474139a1140d10f75bc98bf757fff8b2d7d06",
+              "bytes": 1869
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "ujson-6.1.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "6b2cf4416d97c2e457732c2b96ebcda8686a60dbe2bc1f9f2af8b20570912604",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "ujson__6.1.0__musllinux_x86_64__6b2cf4416d97__0.cdx.json",
+              "inner_path": "ujson-6.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "69059e2729190bd7851bf410edf2ba925b44ddbca86947c998c43faaecfb5fb9",
+              "original_bytes": 1654,
+              "doc_sha256": "0325b6e1687193eb5740cf47a2f33d601c97411d5334b3268cf114913a7b799f",
+              "bytes": 1864
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "cbor2",
+      "version": "6.3.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "cbor2-6.3.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "449e98b5c0ac040bab58869f2ff70873d3bc13f9deb410502ca2a071ebc81eff",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "cbor2__6.3.0__musllinux_aarch64__449e98b5c0ac__0.cdx.json",
+              "inner_path": "cbor2-6.3.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "762be3edbf740d83852c4cf068670c070cd0e328bc3a8b33786c8c7bac347e34",
+              "original_bytes": 1202,
+              "doc_sha256": "ffe9530ade135c2e9f936c9b797f49bb92871e00e13c0a4f49cb4db1a4ec2e8c",
+              "bytes": 1348
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "cbor2-6.3.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "9acae7ac21cca02b67082700adcfad611622bf452de9d5376cbf71e651b2f387",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "cbor2__6.3.0__musllinux_x86_64__9acae7ac21cc__0.cdx.json",
+              "inner_path": "cbor2-6.3.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "c608f09c494f734b91d90f8bb666967a1ff7c2aee7b9d8d4429c9b588ae742be",
+              "original_bytes": 1197,
+              "doc_sha256": "f403c7779f31df9af5a0ccc758802e8a8da34033bf5774f783d2a87f255bfc50",
+              "bytes": 1343
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "rpds-py",
+      "version": "2026.9.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-macosx_11_0_arm64.whl",
+          "wheel_sha256": "eba5d173f7d5708b22a93815017a4611873ed54db9f268077c0dd1ed99cfc858",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__macosx_arm64__eba5d173f7d5__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "68a78a5ba573630537d2d00da64725d4492555f5570edc762511dfe2744f436a",
+              "original_bytes": 20597,
+              "doc_sha256": "228f55e969dfed62c2c8252b0295938861b1964fb3b26e81df7194948f5455e1",
+              "bytes": 12180
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "wheel_sha256": "457866b85daf5034296666168b84a69e0b2e89dc4f1af102b46f6448a60b9063",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__manylinux_aarch64__457866b85daf__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f62bb2b0f51e4e479f7c34e2160c526e12d1a44f0b58c5b0d4ec7e37fb9918c3",
+              "original_bytes": 20594,
+              "doc_sha256": "3b8688cb21531946967cb6961cc96bcda25e18b770c53b01a33d3bed975c432e",
+              "bytes": 12186
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "wheel_sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__manylinux_x86_64__7868b8522429__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "0c8885a9d45f3c9280aeb1e06701077036748b22bd6e3a4201fe09e6b73f99b5",
+              "original_bytes": 20594,
+              "doc_sha256": "3b8688cb21531946967cb6961cc96bcda25e18b770c53b01a33d3bed975c432e",
+              "bytes": 12186
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "5943980471829f6de242a20b109de3111ba6b77e3af0ffc587028ac854b05e6c",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__musllinux_aarch64__594398047182__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "316a0f35b7e7d103622992a1dba989fcf447b5e2a5ec0595f4156082675054d1",
+              "original_bytes": 20594,
+              "doc_sha256": "3b8688cb21531946967cb6961cc96bcda25e18b770c53b01a33d3bed975c432e",
+              "bytes": 12186
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "78326f4cb4427a56ba4996c0762b63be45f06b85f086526420d2b3a66e40f84d",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__musllinux_x86_64__78326f4cb442__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "fb03b677ae40467a59009fb2f66f00bbd23e11001d91e3c5a0b0c5bb56895e92",
+              "original_bytes": 20594,
+              "doc_sha256": "3b8688cb21531946967cb6961cc96bcda25e18b770c53b01a33d3bed975c432e",
+              "bytes": 12186
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "rpds_py-2026.9.1-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "3e93b2cd69a9830be33e03945cd7cda940a0a8bfcfbff41d6144f0cb0d3d8bd9",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "rpds-py__2026.9.1__win_amd64__3e93b2cd69a9__0.cdx.json",
+              "inner_path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "a8db785ad239b49fb141b65c1948186f35166f118fc19e39ca98cc965cbb8255",
+              "original_bytes": 20558,
+              "doc_sha256": "563b681a46b107d05f466d6807f48d64161f58e0bb5c583d82f39d5e0662e165",
+              "bytes": 12180
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "tiktoken",
+      "version": "0.14.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "tiktoken-0.14.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "380873f330b741c4435574f37edb20813d04603ace2d53e0a63560e1fec83010",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "tiktoken__0.14.0__musllinux_aarch64__380873f330b7__0.cdx.json",
+              "inner_path": "tiktoken-0.14.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "c6325e12f27ea64ddb3ef6654360f03d36a66f7b19acb4be6b8b38ef8c6780fd",
+              "original_bytes": 1250,
+              "doc_sha256": "3ed62379d199aa81f6b7b2b0a9190f583fb4c71b9ff1a7f7c901b2415ed1d665",
+              "bytes": 1396
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "tiktoken-0.14.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "3fd7c14b1cb45b486c39fc9b3443bb341f3e2fc7e6f31247f3435a5836651632",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "tiktoken__0.14.0__musllinux_x86_64__3fd7c14b1cb4__0.cdx.json",
+              "inner_path": "tiktoken-0.14.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "cd952e734d334877c5545d2c5e1af5f013686cbaf1b0f79e29408e5747230197",
+              "original_bytes": 1245,
+              "doc_sha256": "f54433f917520f043da05ea681f9d7bc88871f91cd41b78349c267a2ac5fa471",
+              "bytes": 1391
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "tokenizers",
+      "version": "1.0.0",
+      "py_abi": "cp311-abi3",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-macosx_11_0_arm64.whl",
+          "wheel_sha256": "bca06dabbfa0696ff5be3abf8a0c4b13516034b4d6326a53ac64f743990605eb",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__macosx_arm64__bca06dabbfa0__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c5b04f87ede26ace0c6bf64b1140fe6de4fcc63e1231318cf257e2ebfce41255",
+              "original_bytes": 113276,
+              "doc_sha256": "638c847917ffe0b56bb488eded24842eeef7fc3fa84d536f21b3d64827c10152",
+              "bytes": 64662
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "0ba84fc11b68118f328844d99dc667fbf17fa8b884b1c52df19edd9d59bf0f0b",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__manylinux_aarch64__0ba84fc11b68__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "2e5f297378664fa4a50f59d8632140522d2d0fd81f399429f2f592be91b50cfd",
+              "original_bytes": 114371,
+              "doc_sha256": "6483caef376b83256173a46b60259c3ec705b8295de433c965f3d215d902922c",
+              "bytes": 65331
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "18e87a922f1099519a03c72a515c9798dfdcce3d9cbd9e4d65f4459d958649dd",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__manylinux_x86_64__18e87a922f10__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "1ae7df57dccb6e8ff075b0adefb8c0c9f5af107052c2c08693b93dbdc6aa6670",
+              "original_bytes": 116613,
+              "doc_sha256": "022fc35a6c3d6f7611250ca003da663466d878292f2f922cd1d4d4636c60eca6",
+              "bytes": 66635
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "997f1fc48ba88cc402b51c6940cca8d9c06ae91a1b1ccaa2594bb5c18c501eee",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__musllinux_aarch64__997f1fc48ba8__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "d5bc7deb8400ceb36c76cd15cfbe63446c25469857909a63cb6e4931923efe0b",
+              "original_bytes": 114371,
+              "doc_sha256": "6483caef376b83256173a46b60259c3ec705b8295de433c965f3d215d902922c",
+              "bytes": 65331
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "4342813c658d193a8216bafdd980c3f306acce6c9637b5d83c8b6613aaafbef9",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__musllinux_x86_64__4342813c658d__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "729884881a4e318a258a3eb874009e27e3c59c14232444c4fde7eac044edd5a5",
+              "original_bytes": 116613,
+              "doc_sha256": "022fc35a6c3d6f7611250ca003da663466d878292f2f922cd1d4d4636c60eca6",
+              "bytes": 66635
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "tokenizers-1.0.0-cp311-abi3-win_amd64.whl",
+          "wheel_sha256": "55cb7bf9e131b8436c3b22d2c0693cc6d3f596cabbbb46f11a1f8c44f3210662",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "tokenizers__1.0.0__win_amd64__55cb7bf9e131__0.cdx.json",
+              "inner_path": "tokenizers-1.0.0.dist-info/sboms/tokenizers-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "edcdf4aca3ab214fb9183dddb03dee663c86518f58f5d119e0bee7a0237708e3",
+              "original_bytes": 114535,
+              "doc_sha256": "5bbd8dec1d261f4e675c34ee5d2dc3fcab4ac3ca1db6df0ee029f90284d452a0",
+              "bytes": 65784
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "safetensors",
+      "version": "0.8.0",
+      "py_abi": "cp310-abi3",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+          "wheel_sha256": "c80201d22cbf405b80647a60ada77bba06c8fba2da2743ba1e89cdcc39a81f25",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__macosx_arm64__c80201d22cbf__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c5a46fbdca16e0075c5befd574475c483897ad60a6367e5bede9c5375ecfa543",
+              "original_bytes": 47160,
+              "doc_sha256": "341b35a630ed9d78fbec7fce5dbad3d33251af3c3c7a66f5aa19b953aac0b7a8",
+              "bytes": 28179
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "wheel_sha256": "7a46e5ff292c356d6991e60942ba7f79817682d3a2cef0702136448cb9c4d235",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__manylinux_aarch64__7a46e5ff292c__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "685dd77b81abbdf01b972961d6f4b959c8df898ef98ab65a26df78db7687d387",
+              "original_bytes": 40647,
+              "doc_sha256": "4ef2bef8fe4d4117e262262bb39865840e5bc55b9a6fc4d14c3183316f26669a",
+              "bytes": 23461
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "wheel_sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__manylinux_x86_64__fd6f3f93c9a0__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "00d0bf552d8f1493ce598f45faafee9dd0adc805b74cb7ea844a72963743260e",
+              "original_bytes": 40647,
+              "doc_sha256": "4ef2bef8fe4d4117e262262bb39865840e5bc55b9a6fc4d14c3183316f26669a",
+              "bytes": 23461
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "87eec7ffed2b809f05a398a8becb7d013f19f7837cd15d9748580d6cf30dbaf4",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__musllinux_aarch64__87eec7ffed2b__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "5ce8bdc9ffdf91c90dbf9744349f7811073feaf98ac2ae7940bebd703cc90270",
+              "original_bytes": 40647,
+              "doc_sha256": "4ef2bef8fe4d4117e262262bb39865840e5bc55b9a6fc4d14c3183316f26669a",
+              "bytes": 23461
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "8e080062fcde23be189565e1c3305d16751a218ecf9412c8601e64204eb6f846",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__musllinux_x86_64__8e080062fcde__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f4122b396b07016581ff5c9d649b45465d95501817ee8bd511369eabfabfa985",
+              "original_bytes": 40647,
+              "doc_sha256": "4ef2bef8fe4d4117e262262bb39865840e5bc55b9a6fc4d14c3183316f26669a",
+              "bytes": 23461
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+          "wheel_sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "safetensors__0.8.0__win_amd64__096ec1a98435__0.cdx.json",
+              "inner_path": "safetensors-0.8.0.dist-info/sboms/safetensors-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "fa630fc7ae7a129ebecf29954bbb97d6ad8716cd60e8a7f1c6ff173eb25dfa1d",
+              "original_bytes": 37480,
+              "doc_sha256": "f808f7c3118a0124841080ad2c9acb0d125bc3e6aaa848fc218e493582031ab4",
+              "bytes": 21925
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "greenlet",
+      "version": "3.5.6",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "greenlet-3.5.6-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "df19e2d0b1620039af5102563fbd96e8938c7f5c3f5828528d641d9fc585525e",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "greenlet__3.5.6__musllinux_aarch64__df19e2d0b162__0.cdx.json",
+              "inner_path": "greenlet-3.5.6.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "b9b2755e696bdfc3e8fee79046a9e438f593e8f29aba30ac03ee00ff18329cc4",
+              "original_bytes": 1695,
+              "doc_sha256": "d6eff12a9241b6c042e5d099ceb4814dd1585da8c591d09818700a32da2c4bc8",
+              "bytes": 1905
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "greenlet-3.5.6-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "06c0e933290fba8ffe53ead4ae1b8044b0e9754b75cebf381aa2bc3e50d82fac",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "greenlet__3.5.6__musllinux_x86_64__06c0e933290f__0.cdx.json",
+              "inner_path": "greenlet-3.5.6.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "df1c3635ee7660ffeff3546938e9e5ed0670bbac008aff471cdb6e841f3ce48d",
+              "original_bytes": 1690,
+              "doc_sha256": "ce8bb8718d0c04a6b242a031af9ca2cb17a235f8cc597c1f407cf7f930ff8696",
+              "bytes": 1900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "rapidfuzz",
+      "version": "4.0.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "rapidfuzz-4.0.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "8af375cdde3f5ac56604aa267d9a74d7d8d54effbb2cb5781835d1f5e3fcf9ae",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "rapidfuzz__4.0.1__musllinux_aarch64__8af375cdde3f__0.cdx.json",
+              "inner_path": "rapidfuzz-4.0.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "0b81590d60c81537346247a081d9d6385cb82dd58ae3702cd866a1e0f4539cda",
+              "original_bytes": 1707,
+              "doc_sha256": "43e2c739094f2ccba6da0ad7e457e7cea0b99b829c78e3792a0322d75e5c279f",
+              "bytes": 1917
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "rapidfuzz-4.0.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "ee4e2b447be9f7ce4cb1f7b063733664af0cb3d41ec12c8ed3c09280aecbca08",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "rapidfuzz__4.0.1__musllinux_x86_64__ee4e2b447be9__0.cdx.json",
+              "inner_path": "rapidfuzz-4.0.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "0a6a389a12ad7ef96a4fc85965532d21ea528a4f589c8d6e8bcc07d15536758e",
+              "original_bytes": 1702,
+              "doc_sha256": "bed21ef777052943a28ebb61815ea4f675030f175b235e917163765a2ffa615e",
+              "bytes": 1912
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "levenshtein",
+      "version": "0.28.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "levenshtein-0.28.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "7cdc92b438e76f3e7c45c074902083bb63f9fd3a342d42724de962afca819cb6",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "levenshtein__0.28.0__musllinux_aarch64__7cdc92b438e7__0.cdx.json",
+              "inner_path": "levenshtein-0.28.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "a329fb959d6fd900dfcfe1b1f1571d44e00da71e7b7efb505c165fa8d3beeb09",
+              "original_bytes": 1743,
+              "doc_sha256": "c62b0e63b9f578fd89b3bccf5d71261bb23d16db19fc1406510c73e9ee581baf",
+              "bytes": 1953
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "levenshtein-0.28.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "5142304c9614e0cdaf8668c91902da7373a05b9a99c4929963b8ad0d0bd896a6",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "levenshtein__0.28.0__musllinux_x86_64__5142304c9614__0.cdx.json",
+              "inner_path": "levenshtein-0.28.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "75d31a31e7824edf008138269d919f900ea481181ab519e858f2b82d0910e985",
+              "original_bytes": 1738,
+              "doc_sha256": "bccb497a58bbf7f476df66b239f6357c37651d1d5e6afd9c50bae1c8872d2723",
+              "bytes": 1948
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.16.0",
+      "py_abi": "py3-none",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pypdfium2-5.16.0-py3-none-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "8abf568084614a8607d5efd60d313a894a693ad2e7de53c9e09c30deb9e4d1e8",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pypdfium2__5.16.0__musllinux_aarch64__8abf56808461__0.cdx.json",
+              "inner_path": "pypdfium2-5.16.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "e0e7a712c6f9d85b0634eb6503ddf4e38e8faaca3815a5a492b0645b311cd169",
+              "original_bytes": 1704,
+              "doc_sha256": "c64408dc3489ccf69158e8b56f4ce85064cb725944490e40b02263caf2466466",
+              "bytes": 1914
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pypdfium2-5.16.0-py3-none-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "5a3d3dc7d80cec6fe947b6dbdb1f69c3fede10901b710f328d8049b3d3f8dc10",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pypdfium2__5.16.0__musllinux_x86_64__5a3d3dc7d80c__0.cdx.json",
+              "inner_path": "pypdfium2-5.16.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "af636f2392e0b7334f8d66da9e345caf9020271879ccae215f8b8b77922c5424",
+              "original_bytes": 1699,
+              "doc_sha256": "8dd817e47f69d700c8eb8e6718bc9fd7b78c0bf726ed9fbd845173b392f56a22",
+              "bytes": 1909
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "av",
+      "version": "19.1.0",
+      "py_abi": "cp312-abi3",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "av-19.1.0-cp312-abi3-manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "b12898d1d6179ebd544e9b10b857396f9656cb654c3c2ae0056772c06c10ddf0",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "av__19.1.0__manylinux_aarch64__b12898d1d617__0.cdx.json",
+              "inner_path": "av-19.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "bf56d1165b64d396cbb3ec7140c64f6266b81a77c44382be3aa25671efe77f28",
+              "original_bytes": 3470,
+              "doc_sha256": "74cc5afbe8576adb034eab93d5527bdf4571e4e48abe08cc3cf6d3c072e4f469",
+              "bytes": 3936
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "av-19.1.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "11b038fd6a842030fb7d2bc9bb43c1fe3fe57009f98fe7c9ac9a5c26e1c4c190",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "av__19.1.0__manylinux_x86_64__11b038fd6a84__0.cdx.json",
+              "inner_path": "av-19.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "6d958774cdbe0a22d342df5449df1c64ea0eeff5871a15966933a9bc1ce6d5ce",
+              "original_bytes": 3465,
+              "doc_sha256": "1bdd903a20080514fa4389ac0a6056be18290c5725428497695996715053f308",
+              "bytes": 3931
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "av-19.1.0-cp312-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "488f6867ac51c1adc273fa239879156976a04d708591bb34efae399247685d8f",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "av__19.1.0__musllinux_aarch64__488f6867ac51__0.cdx.json",
+              "inner_path": "av-19.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "629279d5a0439c4eaded9abce9ecc262347188a734367e634aad401fbbd220c8",
+              "original_bytes": 5885,
+              "doc_sha256": "2660dfe4896471a005f0fb9e551719edb44983b765c769f65476aba39c8bb8bf",
+              "bytes": 6735
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "d3015d48cbd51c52c5b861a8c58209e854a3dd8f619e9635cc7fc61916b63c04",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "av__19.1.0__musllinux_x86_64__d3015d48cbd5__0.cdx.json",
+              "inner_path": "av-19.1.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "13643ca7425c46f0da5e069ca7a7d4d1e5a22d0d2f35c8d781b9421216568e63",
+              "original_bytes": 5880,
+              "doc_sha256": "11b5dcbb5146b931fb05db7c296166ec4cf93db24db6fe240cc53d85aa9e59ed",
+              "bytes": 6730
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "cchardet",
+      "version": "2.5.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "cchardet-2.5.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "18a8c47d35c33fc9b99155c608bc1c88f81361b7d0372e0085dab0103a5ec9f4",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "cchardet__2.5.0__musllinux_aarch64__18a8c47d35c3__0.cdx.json",
+              "inner_path": "cchardet-2.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "38b06230faba02556cc892da41ab8b452a8c89d85cf81e977dda6fbe1a7d08f1",
+              "original_bytes": 1695,
+              "doc_sha256": "54ff57e805420108610a468169de6d21830c679655a737cefd98b1bd49476a2d",
+              "bytes": 1905
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "cchardet-2.5.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "59c059edaecd28139e86eaba1cf4599155d547e9a67343fa77c28eb8e77ac099",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "cchardet__2.5.0__musllinux_x86_64__59c059edaecd__0.cdx.json",
+              "inner_path": "cchardet-2.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "bd9e389e46bc5c4ec912f82814ba503c9ddb21ebaaf47f4d1170dc8e1ee440f9",
+              "original_bytes": 1690,
+              "doc_sha256": "71e9cedda5060e236517f128ae449a7865d6ee64302e831343ae68a541db0703",
+              "bytes": 1900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "kiwisolver",
+      "version": "1.5.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "kiwisolver-1.5.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "f942903fde7363d1d879057ec5de01310efda2597161784d752fa9953a01a71a",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "kiwisolver__1.5.1__musllinux_aarch64__f942903fde73__0.cdx.json",
+              "inner_path": "kiwisolver-1.5.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "d50dfdc0ade55f4e6774f5acbaa368f1efda93c75c34d7f07ba9e1cf4c9a5620",
+              "original_bytes": 1719,
+              "doc_sha256": "02c60b94ab529e4b0dfddc985cfa3d527fcd55d3819e0fedb874f5d5bbfbd6a9",
+              "bytes": 1929
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "kiwisolver-1.5.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "d09037ca068d784ebc4aec290ef952ca27ac15dd9c0b5801a88c6e1096b83e6b",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "kiwisolver__1.5.1__musllinux_x86_64__d09037ca068d__0.cdx.json",
+              "inner_path": "kiwisolver-1.5.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "9fce64967a1c01515d83cc2ff5aec7beadc3cde92d8d58c7568894a6109e2ad5",
+              "original_bytes": 1714,
+              "doc_sha256": "1c7fea39a2f961a5f850ce89246453d150ea73d41550e45f9f46a0b5910e8e0a",
+              "bytes": 1924
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "contourpy",
+      "version": "1.4.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "contourpy-1.4.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "20da2f86bfaed60dbba729fe738c8241b1dd22b6cf7e8cbbf30df290bd04ba28",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "contourpy__1.4.0__musllinux_aarch64__20da2f86bfae__0.cdx.json",
+              "inner_path": "contourpy-1.4.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "89ccf418e037c0bdac94afff25bfa9f87e3177a4f558626e8d7d03c87aee761c",
+              "original_bytes": 1707,
+              "doc_sha256": "53d8fa5bd5b7d1338b7721db4362b93fae5c518e3b2ed5978597f31a92215612",
+              "bytes": 1917
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "contourpy-1.4.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "6ced1670fafee703b8277ab1645072a226e74f167166eae146fb743916119b67",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "contourpy__1.4.0__musllinux_x86_64__6ced1670fafe__0.cdx.json",
+              "inner_path": "contourpy-1.4.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "0dc11ae2e4824102602e0dd6bd026b409c16e1349eef7e2d577a1b5b59433ad6",
+              "original_bytes": 1702,
+              "doc_sha256": "46c6b03be88bfb8a25206c17aeb36eae411e506d6c913879d5474d623287927a",
+              "bytes": 1912
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "xgboost",
+      "version": "3.5.0",
+      "py_abi": "py3-none",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "xgboost-3.5.0-py3-none-manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "83f7207200e0ddc95cc1a673d68f684b45d5442524c3ff9002f142ca98073ae3",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "xgboost__3.5.0__manylinux_aarch64__83f7207200e0__0.cdx.json",
+              "inner_path": "xgboost-3.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7d45536b1a6565c987725068e687f10226696a406a4fbf115e66445310166d0d",
+              "original_bytes": 1298,
+              "doc_sha256": "cacc89282dccfa73d5a9535e56db8a2de30a3d51ead9bdb302b52e280ea4bfbc",
+              "bytes": 1444
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "xgboost-3.5.0-py3-none-manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "8c11aec48d8fa5cac306bfd9ff5667bfa5a65a83cdfdee10377b9cc1c761f039",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "xgboost__3.5.0__manylinux_x86_64__8c11aec48d8f__0.cdx.json",
+              "inner_path": "xgboost-3.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "0b75e853abac1b8748291f4374a31f4ddf9ba984a243c639b227b1b95a393a95",
+              "original_bytes": 1293,
+              "doc_sha256": "9e22e16086f9c95d6078c45391c0bd243e4e66a2581ccf19bada0d767263e539",
+              "bytes": 1439
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "scs",
+      "version": "3.4.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "scs-3.4.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "7a7840a2a3d33d8d70d605376a34c1e2361a0b4c778a4894600e954549d55691",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scs__3.4.0__manylinux_aarch64__7a7840a2a3d3__0.cdx.json",
+              "inner_path": "scs-3.4.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "cc8245e9078bfe6a433815d12e45b8d0351bb6fc37036eac11b7e0ac721756b7",
+              "original_bytes": 1863,
+              "doc_sha256": "64726586566b5e666e95070713922e9c697abf5061f1da5b73d2d52be78df321",
+              "bytes": 2073
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "scs-3.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "ba7539a50c2559984c4ffc81c455f65a32c5d6f8c0f7cc35956dcbf73b9c27f1",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scs__3.4.0__manylinux_x86_64__ba7539a50c25__0.cdx.json",
+              "inner_path": "scs-3.4.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "a53b5999e1fea9ae259346b8b780ca0abf38978d0ed85a2ab85e137522c5ecc5",
+              "original_bytes": 2381,
+              "doc_sha256": "8b4b2e3a0314ced9ab40f2aac0ffaf429334159b8575894e0041e02a21d0c1c2",
+              "bytes": 2655
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "scs-3.4.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "a84b1c19fd16291d95aaf740344eb3e7c55bd2ff3f78cceeddd849374024ddb2",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "scs__3.4.0__musllinux_x86_64__a84b1c19fd16__0.cdx.json",
+              "inner_path": "scs-3.4.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "f27e5a7cc30f572ab065144b27df92af385c48ab1f732dcfe35fcb8be76c23f1",
+              "original_bytes": 2511,
+              "doc_sha256": "571b129cbd81041b7899f7254dea87800c28cadd4f694cb2fac51e79e1d31556",
+              "bytes": 2849
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pyodbc",
+      "version": "5.5.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pyodbc-5.5.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "d69c8f41bfaabd1856534843672043c64e04cbbe36033c23adb314dd2fe530d2",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyodbc__5.5.0__musllinux_aarch64__d69c8f41bfaa__0.cdx.json",
+              "inner_path": "pyodbc-5.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "3700532089a745a2d0a3b33724565db676c08fe618fc5c9264ae4b33274339e4",
+              "original_bytes": 1671,
+              "doc_sha256": "ee3488d627c1f91b5b9c535febbaf0ba1a6a5239e550f01a731136ee7ae65383",
+              "bytes": 1881
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pyodbc-5.5.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "eb5ac58938238e6759b9e5ef4b582d2bdcd360db2f33afcc777ed4f53680c7d9",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyodbc__5.5.0__musllinux_x86_64__eb5ac5893823__0.cdx.json",
+              "inner_path": "pyodbc-5.5.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "0809d26902c3a7e0c02f1bd82d5e46dc4b9b155455fc7516f062859e8ff54b38",
+              "original_bytes": 1666,
+              "doc_sha256": "55aa07ffaa291452c0e372222b9fedacd2c516abc1e016aa9ecefb2a7af0abb9",
+              "bytes": 1876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pyzmq",
+      "version": "27.3.0",
+      "py_abi": "cp312-abi3",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "pyzmq-27.3.0-cp312-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "220095b4c11b0542ae5c0d67411331d3819753ee9ec0468e63a4ca6fd4ccf50f",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyzmq__27.3.0__musllinux_aarch64__220095b4c11b__0.cdx.json",
+              "inner_path": "pyzmq-27.3.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "a18f12fdad3f1dda9b6cd86add522f6a04000701f534bca5ff9638cbb8d6467e",
+              "original_bytes": 1666,
+              "doc_sha256": "d5d3c121397918dfcdbefac6fe9cd89c514020018ea761a83ab9ef97ee1011c4",
+              "bytes": 1876
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pyzmq-27.3.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "d317685b83663fbd03ca8b5c34add7463e9bed094e3e1a69d2a895130b64ffaf",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pyzmq__27.3.0__musllinux_x86_64__d317685b8366__0.cdx.json",
+              "inner_path": "pyzmq-27.3.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "2a6e5d7cf1939287b7957f4ed10252c7a35115c8fa52d0488caf0344b7fb37a1",
+              "original_bytes": 1661,
+              "doc_sha256": "5c433d953fd58a8d4ac535d5bbc29a5c9cc9df0faccc336fc899e4928c605658",
+              "bytes": 1871
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pygit2",
+      "version": "1.21.1",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "manylinux_aarch64": {
+          "wheel_filename": "pygit2-1.21.1-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl",
+          "wheel_sha256": "a0ff2fd0caccb208738b1f7218eb6862438e4d7c9b1fad96c13a32c88aab0871",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pygit2__1.21.1__manylinux_aarch64__a0ff2fd0cacc__0.cdx.json",
+              "inner_path": "pygit2-1.21.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "63429f223b8e50b7d934c6c8ce10f1c832f8459bcdb368164fd42418fcc2cfad",
+              "original_bytes": 1353,
+              "doc_sha256": "5ecba5ac7f029d2a50c0b980aef0230c34a48db955165ec38b5d4f2255f23c35",
+              "bytes": 1499
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "pygit2-1.21.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+          "wheel_sha256": "688b5bb479101e4f7d4b040268cb114de0163aa06de4fee79c3c615c22a76743",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "pygit2__1.21.1__manylinux_x86_64__688b5bb47910__0.cdx.json",
+              "inner_path": "pygit2-1.21.1.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "7473a7a99ecb183da42be6afc8b1c54c2cdcd496830484f27f8764acbea404e9",
+              "original_bytes": 1343,
+              "doc_sha256": "6e04140ce0192186e56e05d2ac0c75db99f799ffc42387db8505a30f6118178a",
+              "bytes": 1489
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "preshed",
+      "version": "3.0.16",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "preshed-3.0.16-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "a8da4a9f1a0b7dcfb55c49a4ca948564540a88c985039cae680659564f1ba722",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "preshed__3.0.16__musllinux_aarch64__a8da4a9f1a0b__0.cdx.json",
+              "inner_path": "preshed-3.0.16.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "517162ec292c720bfed59f0b8b6c0a54d5577ff43a7f22468eb43402a34898e5",
+              "original_bytes": 1695,
+              "doc_sha256": "34b4f6e41a638ae7e7e39ed140f119ae54323977f76843f3ea9b75267331a920",
+              "bytes": 1905
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "preshed-3.0.16-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "52efcafbb2a7b4ea1291691f9070cbc344e31a5d428b5c1371da5f3325c7dc52",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "preshed__3.0.16__musllinux_x86_64__52efcafbb2a7__0.cdx.json",
+              "inner_path": "preshed-3.0.16.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "9c082208c91f62db3f81b4cddc6e50784306aa1180a4e35a2f5dc04ae2cbbce6",
+              "original_bytes": 1690,
+              "doc_sha256": "b945440fdac52493292ec3fecc36b122aeef6120d38ac57ea7199c8ed16d10f7",
+              "bytes": 1900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "thinc",
+      "version": "10.0.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "thinc-10.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "e2e59e3afbf198d837b3d88fcf99c94ab6e295fa9ff307e79098f2c4cdfcc2a9",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "thinc__10.0.0__musllinux_aarch64__e2e59e3afbf1__0.cdx.json",
+              "inner_path": "thinc-10.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "21af515b4e11b8fee6dc71903315b93212211cbeb4a24d30d66d14c808754ef7",
+              "original_bytes": 1671,
+              "doc_sha256": "cb4a5b666bf67a63d63cf3c20fc57038145db87aa0e1044c9effab39350a9544",
+              "bytes": 1881
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "thinc-10.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "05637124288275ef265c371338686966a039a58b3c86da09298345cf17eb2433",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "thinc__10.0.0__musllinux_x86_64__056371242882__0.cdx.json",
+              "inner_path": "thinc-10.0.0.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "6e2627e2f671cbc8d124b42b64c0033d5ba66c1ab787bcb31dbc77ef9da790ad",
+              "original_bytes": 1666,
+              "doc_sha256": "7641f840c95abe8b8da9bba20948199d22879e0ffb37a2c195b987433480cb65",
+              "bytes": 1876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "spacy",
+      "version": "3.8.21",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "musllinux_aarch64": {
+          "wheel_filename": "spacy-3.8.21-cp313-cp313-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "23dcf9d21011baef61208b1628b17814b02e48eb5b4aecbf9cbe5c502337709e",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "spacy__3.8.21__musllinux_aarch64__23dcf9d21011__0.cdx.json",
+              "inner_path": "spacy-3.8.21.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "b246a0e9719627b603bbc61cd845f86ca2a6ec285a22f706a1496ace99fc1214",
+              "original_bytes": 1671,
+              "doc_sha256": "c066ed74569b5891829a755a529da9ddd2d9604bf2b26a340004a5e725a19bf4",
+              "bytes": 1881
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "spacy-3.8.21-cp313-cp313-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "839c864756702473baca1c44310ef737356603c1d14da61213cb82f10fb711fd",
+          "tools": [
+            "auditwheel"
+          ],
+          "docs": [
+            {
+              "file": "spacy__3.8.21__musllinux_x86_64__839c86475670__0.cdx.json",
+              "inner_path": "spacy-3.8.21.dist-info/sboms/auditwheel.cdx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.4",
+              "original_sha256": "ac7ad6f11d3d5fc7bbb2bf04b02cf1a621e919dee9d0221e2fa50b4aa1659e4d",
+              "original_bytes": 1666,
+              "doc_sha256": "70ed9233728355c9a2a6c173fb569938378f186926198e6821fc823f35b00399",
+              "bytes": 1876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "pendulum",
+      "version": "3.3.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-macosx_11_0_arm64.whl",
+          "wheel_sha256": "b13c6f2726a14114c11137dd800ded3fc31f6666eb96e902d4504adc6b5d4e78",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__macosx_arm64__b13c6f2726a1__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "7d53a425e29d5f3e6a5580f8a80f9365e1a4301eeebcc440002ae676ea756a4e",
+              "original_bytes": 16081,
+              "doc_sha256": "42bd824bc87975a390076b5ab6fb042135cfda783bddaa088ef19ec1e66abde9",
+              "bytes": 9745
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "wheel_sha256": "bacf141e9b6419a67b1fef994bac98b3becf68472f3b7914cf5c04077013126d",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__manylinux_aarch64__bacf141e9b64__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "2a7274870276bae468f0d32f42721c6b4daad1245a4b5c4317007fa155103f9d",
+              "original_bytes": 16078,
+              "doc_sha256": "e6d958087db495484000953fd6180d92bf5507a60493b930a245dca5208f2dc6",
+              "bytes": 9751
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "wheel_sha256": "cb37111ead5f13cedf61f27bdbb8edb108b8754005d8c2e1887890047f848b0d",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__manylinux_x86_64__cb37111ead5f__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "7d31d338df51a9543a2b878accc37ce56d3c173b23a9a6d0f28e9c96eaaea54e",
+              "original_bytes": 16078,
+              "doc_sha256": "e6d958087db495484000953fd6180d92bf5507a60493b930a245dca5208f2dc6",
+              "bytes": 9751
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "569c9473ea14103d10a413d18b4c785ca1e14231253175a89b8893168e76f153",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__musllinux_aarch64__569c9473ea14__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "800f981285a345fbdcdc76c6a033a0b535db46f6e29ebd31427fcddc9fed7afb",
+              "original_bytes": 16078,
+              "doc_sha256": "e6d958087db495484000953fd6180d92bf5507a60493b930a245dca5208f2dc6",
+              "bytes": 9751
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "3e6f8c40df456f0dcfd85f6310e7f9d9223758403c48f4934d4db9dbc4a73caf",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__musllinux_x86_64__3e6f8c40df45__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "5347cc44ae73c0b545544fbdaf2481b0b8a71197fb3f2e0ab46c32f854d5f27c",
+              "original_bytes": 16078,
+              "doc_sha256": "e6d958087db495484000953fd6180d92bf5507a60493b930a245dca5208f2dc6",
+              "bytes": 9751
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "pendulum-3.3.0-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "4ac1b10a20f045b5535913e4bc5eb285ab242709a5011fb2cc2dcf6c96fb7a14",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "pendulum__3.3.0__win_amd64__4ac1b10a20f0__0.cdx.json",
+              "inner_path": "pendulum-3.3.0.dist-info/sboms/_pendulum.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "b9680f247a292bbf996fb6bfaa531c53d2ef86990153bd184b7690882f66dbed",
+              "original_bytes": 16042,
+              "doc_sha256": "550d6ceb3369a82d021523675e5c9c913bfb31fb2656ee0ca1bd2f6943cfe7fc",
+              "bytes": 9745
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "jiter",
+      "version": "0.21.0",
+      "py_abi": "cp313-cp313",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-macosx_11_0_arm64.whl",
+          "wheel_sha256": "05c1ea7af5773b46279b49be28392263de27e0f2dd700ea068f6f609654ad6cf",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__macosx_arm64__05c1ea7af577__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "caab395c80433a0a2bb1303a22169edf3318874b65c82bb2e6e5ad16aedc6b16",
+              "original_bytes": 56235,
+              "doc_sha256": "3f8167bda06539d83efda61b20502c95078a2cb91955b55e233304cecd490a9b",
+              "bytes": 33147
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "541002decc8889d1005f97bf9a3441327fae893564464123debfcd0d13db1fe1",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__manylinux_aarch64__541002decc88__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "52357327cb6f6ccaee5c56b0b7bfd4d5e4f32ff63a973e188f11c6139457c866",
+              "original_bytes": 56229,
+              "doc_sha256": "eb0397c0d32f3ea889f1ca9a211b6a1a6fe42c9412b6b27b5e18f83a4e075bc1",
+              "bytes": 33159
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "509aab1b15f117ea350d908ed1c04d8907cb1a54e46a5668f0a03cc7aeec5570",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__manylinux_x86_64__509aab1b15f1__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "6e11301a419959b964e8b02d0881aad063617e36c6bc812f4d0a364fcbf3de50",
+              "original_bytes": 56229,
+              "doc_sha256": "eb0397c0d32f3ea889f1ca9a211b6a1a6fe42c9412b6b27b5e18f83a4e075bc1",
+              "bytes": 33159
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "791b75fd25fac4ad15576a58d7f365188fbf27b9bdd0b4ac30d5f264c87b9f6c",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__musllinux_aarch64__791b75fd25fa__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "d58537392ffcf465feb6bc7e3dcb6c2eb5adb1604c8269dbae45cff0eca4a5f1",
+              "original_bytes": 39599,
+              "doc_sha256": "f79725dadfdc818b86057d85a8c9af69c48a28ec0e4e855cf8d462a085ae7a70",
+              "bytes": 23426
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "834978ec24c7b4130f8d591657de28988470b4e0fc0ecf879a8f13d932fede8e",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__musllinux_x86_64__834978ec24c7__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "6e03ff380a3c1d9db07e95ac9edee10966d2753377c6b606a54081e4a76d17b9",
+              "original_bytes": 39599,
+              "doc_sha256": "f79725dadfdc818b86057d85a8c9af69c48a28ec0e4e855cf8d462a085ae7a70",
+              "bytes": 23426
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "jiter-0.21.0-cp313-cp313-win_amd64.whl",
+          "wheel_sha256": "87b010587983de7933713f1d092a477436167b5b19ad5e2ac4de7160ab873920",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "jiter__0.21.0__win_amd64__87b010587983__0.cdx.json",
+              "inner_path": "jiter-0.21.0.dist-info/sboms/jiter-python.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "65a743131868443aaf71c0f6aa248b0750e4dd9ca51eae7e0defb21a084b492a",
+              "original_bytes": 56158,
+              "doc_sha256": "908365b439acee348f54d000ddfe3267832983e11830151eddb6b472a2e0a8bd",
+              "bytes": 33148
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "nh3",
+      "version": "0.3.8",
+      "py_abi": "cp39-abi3",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "wheel_sha256": "3b7f2915b46d7b6c8f1cf583f461b3a4d0ab727b23693eda54b3d1c8a968598e",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__macosx_arm64__3b7f2915b46d__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "b79688295379df7f86cc58998450b898d9e0fc676997a89b298963a692a778d7",
+              "original_bytes": 93506,
+              "doc_sha256": "92e0abcf5c9ad3a5a6ed79bb54e46f44ebb578d7d18f2f73e2d73128027c84da",
+              "bytes": 56336
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "92455caf010434168c26d5b2fd523bd588fce796b1a8067fef0a51f9e88f5cf7",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__manylinux_aarch64__92455caf0104__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "e8415eef48137d87cc7b1564c60a1a47315fe6939525a4cd461fa552e7ade49e",
+              "original_bytes": 93503,
+              "doc_sha256": "bf618dd73e862fb7387b7d823b260a9dda4683026b40367760df4aaa91a90703",
+              "bytes": 56342
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "3e97326a8c7b537b5583aad483f249d7c8d0398fbf7b61a995fc508ffdc0d2ee",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__manylinux_x86_64__3e97326a8c7b__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "6629b0f34a786e807557081dda1fbebeeab0e703782d66adfef80459b9e59bd7",
+              "original_bytes": 93503,
+              "doc_sha256": "bf618dd73e862fb7387b7d823b260a9dda4683026b40367760df4aaa91a90703",
+              "bytes": 56342
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "3ce8966c7eb0d5e4a7e94de1d005c2298f0f26920c818d5912f4f57be0200861",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__musllinux_aarch64__3ce8966c7eb0__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "69e4d781c2a422b4654e2a361db098b13b619e8649fdf2a8ac8dcdd33282ce45",
+              "original_bytes": 93503,
+              "doc_sha256": "bf618dd73e862fb7387b7d823b260a9dda4683026b40367760df4aaa91a90703",
+              "bytes": 56342
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "1e04c04f7b5eecd8d25ef95ae34503e449211a086ca99dd709f34a46a47d65e5",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__musllinux_x86_64__1e04c04f7b5e__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "d8c56983430dfeecc0787dd744c37901ff5f96d47e25457360f2022ef152ce84",
+              "original_bytes": 93503,
+              "doc_sha256": "bf618dd73e862fb7387b7d823b260a9dda4683026b40367760df4aaa91a90703",
+              "bytes": 56342
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "nh3-0.3.8-cp39-abi3-win_amd64.whl",
+          "wheel_sha256": "835514cc418afe7815af9855b7461bd050a0eaa5a40487fc369b69d63b60dbff",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "nh3__0.3.8__win_amd64__835514cc418a__0.cdx.json",
+              "inner_path": "nh3-0.3.8.dist-info/sboms/nh3.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c26b3d9171a58ff3fe5773252208dce23b5d657d76ccc604fea7688ac13bd48e",
+              "original_bytes": 94276,
+              "doc_sha256": "f5aa75f9dd8b740972a5a95f82a3b3b77817b196b03480ac5e165d470b638ce8",
+              "bytes": 56865
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "watchfiles",
+      "version": "1.3.0",
+      "py_abi": "cp310-abi3",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl",
+          "wheel_sha256": "bbc1198edfdc90fda0600f825aa94150f428dfcbf8138746f55998e0e660d64c",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__macosx_arm64__bbc1198edfdc__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "a6f6fe2e3b8e26ee836e234af138fd0f7c7ee049debd1dadc13c6744005c4bcd",
+              "original_bytes": 29604,
+              "doc_sha256": "404d12e7c139b8f8ef38129d3af414d1e9a9c01a8e9d1338d31fbf1eec46d1c0",
+              "bytes": 16735
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "wheel_sha256": "4af9c464d410e8c44b58ddf1cbec7c3a02c1cb2c6c80df9c74659ba2fbda0ab5",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__manylinux_aarch64__4af9c464d410__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "426761ccbbac26a4604dd905ca47a1de1ba99480945b26a49bd84b77051e05e2",
+              "original_bytes": 32134,
+              "doc_sha256": "3bcab426d3dd72bd1426a104847b9eda87ed43e16a1025148417abb61fcad24b",
+              "bytes": 18180
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "wheel_sha256": "b5768b49e426fd5b550b012c866db347cdf15c398ef98dc557b6e6b72fa74cd1",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__manylinux_x86_64__b5768b49e426__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "a2f7c6822e49c6a02e9cc56b86a6767ca4f46d9f69a762d77c8d48871de5aef8",
+              "original_bytes": 32134,
+              "doc_sha256": "3bcab426d3dd72bd1426a104847b9eda87ed43e16a1025148417abb61fcad24b",
+              "bytes": 18180
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "f0c9865240e065a2247f4b5248528ae3d01e0e8ae071462c250c884dc16e3ee3",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__musllinux_aarch64__f0c9865240e0__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "456b36a8310a0e71f12370329c06e84461105f5a512a38fc09ab6ed96f7efb8f",
+              "original_bytes": 32134,
+              "doc_sha256": "3bcab426d3dd72bd1426a104847b9eda87ed43e16a1025148417abb61fcad24b",
+              "bytes": 18180
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "380f513d26cc2e598266b88d66456e07d67ef4be8f0f435a1154d9c44b43d509",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__musllinux_x86_64__380f513d26cc__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "c2c232a650560e7f9599b29acfe4403a9360dbdb54e6b50bed827e7525806b40",
+              "original_bytes": 32134,
+              "doc_sha256": "3bcab426d3dd72bd1426a104847b9eda87ed43e16a1025148417abb61fcad24b",
+              "bytes": 18180
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "watchfiles-1.3.0-cp310-abi3-win_amd64.whl",
+          "wheel_sha256": "1acabde19b67e673274e89a04d613b7fb1f122e2c4b8ec9a581e59c149264b61",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "watchfiles__1.3.0__win_amd64__1acabde19b67__0.cdx.json",
+              "inner_path": "watchfiles-1.3.0.dist-info/sboms/watchfiles_rust_notify.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "af2cd90f0a34b91b624d4179d84b9884f933f03eeb1179a1994bdb76ae756505",
+              "original_bytes": 31598,
+              "doc_sha256": "321ba84469144f6ae5de6a860f9ebcbbc73c82f3c19d3f966afb4d9eadee27af",
+              "bytes": 18211
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "ruff",
+      "version": "0.17.8",
+      "py_abi": "py3-none",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-macosx_11_0_arm64.whl",
+          "wheel_sha256": "c868910abb6414d441e2fd2107c26ab535f54989c9801db3779b15a4a35f92df",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__macosx_arm64__c868910abb64__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "eed3a56157f201e6d10a5fa734018b76b73df3dfc5a92ab2e07b69c2ed6c626c",
+              "original_bytes": 393765,
+              "doc_sha256": "d83edeef2730ef1bd8768574e18e9986fba3851d5a1899ac364de25aad96b9bd",
+              "bytes": 244724
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "wheel_sha256": "587f1062e2ad0edcee1531ec91658b4fc2380c3773c7ea94db4a4d9348002efe",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__manylinux_aarch64__587f1062e2ad__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "b9c59d90cb35a1965e6d0d5a37ad7e592beb31ae19245859597dbf0a12d6c754",
+              "original_bytes": 394814,
+              "doc_sha256": "22fd68dccd9a86c54e0832c4c3d6f08a124743f01bb23b01e8a80eab7e5006f6",
+              "bytes": 245365
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__manylinux_x86_64__c7bd5ecaa7d7__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "5ff4e89d42e97b75e770e780b38071a5ef7d7d2d921130e0e07a27f86a055c48",
+              "original_bytes": 395986,
+              "doc_sha256": "44837fbd1f9b48eb3b59dd4ea8e3f83e3e8b2ab3f07feaeaec7d668af7c72247",
+              "bytes": 245967
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-musllinux_1_2_aarch64.whl",
+          "wheel_sha256": "fa99ad7d33d49ef792889959f9916ca37cf4ad87f5b796a36ab0dbd3c31c1e40",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__musllinux_aarch64__fa99ad7d33d4__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "4aed24531bddc663d6479a79448d6cb072917c03fc364abec55e099fda6d96bd",
+              "original_bytes": 394814,
+              "doc_sha256": "22fd68dccd9a86c54e0832c4c3d6f08a124743f01bb23b01e8a80eab7e5006f6",
+              "bytes": 245365
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-musllinux_1_2_x86_64.whl",
+          "wheel_sha256": "7e7c2dfccb55165da4030be2bef959aaf5e5d80aa8b4e47c6d37089ef3fcf909",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__musllinux_x86_64__7e7c2dfccb55__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "2cf2bb5c3230409d198fa386f9d779b862ae82231d5a13b64acc4cdd244ff6eb",
+              "original_bytes": 395986,
+              "doc_sha256": "44837fbd1f9b48eb3b59dd4ea8e3f83e3e8b2ab3f07feaeaec7d668af7c72247",
+              "bytes": 245967
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "ruff-0.17.8-py3-none-win_amd64.whl",
+          "wheel_sha256": "8113402adfdac5d658656755bc8c56f457d28a9396aa6668c97d14df7f6a46d2",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "ruff__0.17.8__win_amd64__8113402adfda__0.cdx.json",
+              "inner_path": "ruff-0.17.8.dist-info/sboms/ruff.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "8a6c5b67fcd6d4147c6c05566dbeca0c0a02d0011f1ed5b99fd2bdac3a5e404c",
+              "original_bytes": 397436,
+              "doc_sha256": "e7c038aed44c6f6e17b75905f8f749d3f6a44a77a902b8c26a8c9f8da74c080b",
+              "bytes": 249050
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "uv",
+      "version": "0.14.0",
+      "py_abi": "py3-none",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "uv-0.14.0-py3-none-macosx_11_0_arm64.whl",
+          "wheel_sha256": "facb765f1064d5831935155ff350e181a691aeb57671edac3df03e4fc19c43ee",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__macosx_arm64__facb765f1064__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f51634788b811fa0e307a08f4b71cf2904538cb357d4100cde20e32cbabe198f",
+              "original_bytes": 783788,
+              "doc_sha256": "68aea0ccf1c554d95c90b90f3ffde80e1f186bd37a2e7389f2211dec9ea29cea",
+              "bytes": 517293
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "uv-0.14.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "8e0f49f43a6b8dffa1101e53543e751f8ef2b89e2554b820dfd556bc4a4ae3c3",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__manylinux_aarch64__8e0f49f43a6b__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f2534b2f54b00243ee621fbddcbb195774707ca234f6ca1271ee4e4bce29d7ac",
+              "original_bytes": 796792,
+              "doc_sha256": "a8c1ef9696d4f9bcc0bff1affd8b6a8f2b7e72c7dae9eae02961ec38e8e9a566",
+              "bytes": 529166
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "uv-0.14.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "8e0f49f43a6b8dffa1101e53543e751f8ef2b89e2554b820dfd556bc4a4ae3c3",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__musllinux_aarch64__8e0f49f43a6b__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "f2534b2f54b00243ee621fbddcbb195774707ca234f6ca1271ee4e4bce29d7ac",
+              "original_bytes": 796792,
+              "doc_sha256": "a8c1ef9696d4f9bcc0bff1affd8b6a8f2b7e72c7dae9eae02961ec38e8e9a566",
+              "bytes": 529166
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "wheel_sha256": "db600d1278ae358b79cad74f956e1e147a9d234303dbf67c2749bb9f0446bb66",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__manylinux_x86_64__db600d1278ae__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "066b2d6b9ec345a2bd767a156b1f7e4cc6282cadceda4b8d866ea872fcf53660",
+              "original_bytes": 796666,
+              "doc_sha256": "3eea85dd678af4b1607db13ed16e02e61191377d9fafb60c25eb4094907e4638",
+              "bytes": 529040
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "uv-0.14.0-py3-none-musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "f8931a38a233d76dcd5ce36056d53d5e9cd3d68b0eecbd8a4efdf059abdd731c",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__musllinux_x86_64__f8931a38a233__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "fb9fde09a511133b2d24b40656056725a77f4a60d7bce9ee225bf796a0f34fc7",
+              "original_bytes": 796666,
+              "doc_sha256": "3eea85dd678af4b1607db13ed16e02e61191377d9fafb60c25eb4094907e4638",
+              "bytes": 529040
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "uv-0.14.0-py3-none-win_amd64.whl",
+          "wheel_sha256": "bf2aa77b0798ddc74520593c4a89f37deca603761eec08a792587a934f42ecb3",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "uv__0.14.0__win_amd64__bf2aa77b0798__0.cdx.json",
+              "inner_path": "uv-0.14.0.dist-info/sboms/uv.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "8c1475b4aea6778ce28099bd6c541ae502ab731cd057b8b54adc6fe2424ee5f4",
+              "original_bytes": 790736,
+              "doc_sha256": "dec5b16e6a18543742f8305f6a029dfd9ff3a8da4941a38e11115151935d5dc2",
+              "bytes": 532379
+            }
+          ]
+        }
+      }
+    },
+    {
+      "package": "maturin",
+      "version": "1.16.0",
+      "py_abi": "py3-none",
+      "platforms": {
+        "macosx_arm64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "wheel_sha256": "131fcc17ddb3ccc48aa183d2172ebf994c322b858e1b9694fb8744d783df66f6",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__macosx_arm64__131fcc17ddb3__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "208a9bbc3ca724198e0dd23f1d773bdb3404a7f012c45b6b38d9e612ffaf27d9",
+              "original_bytes": 387786,
+              "doc_sha256": "6a52a459e547b39893be719c7bc8a268b5a978b07ca58c0be27ad481d2af9bb8",
+              "bytes": 237376
+            }
+          ]
+        },
+        "manylinux_x86_64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "837db2f4d93d4899c3ac393fb3cc9eebf35b6002336e5d574f4a4fb6c49fe283",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__manylinux_x86_64__837db2f4d93d__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "111b4eb05b6d8b690ee588f1716067704833fc3c661724436dc264fa82622dd7",
+              "original_bytes": 395617,
+              "doc_sha256": "e650baa7489e5f11edc2bc0805518babe9d1f20145ad183716b75cf9a91cdcf7",
+              "bytes": 241641
+            }
+          ]
+        },
+        "musllinux_x86_64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.musllinux_1_1_x86_64.whl",
+          "wheel_sha256": "837db2f4d93d4899c3ac393fb3cc9eebf35b6002336e5d574f4a4fb6c49fe283",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__musllinux_x86_64__837db2f4d93d__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "111b4eb05b6d8b690ee588f1716067704833fc3c661724436dc264fa82622dd7",
+              "original_bytes": 395617,
+              "doc_sha256": "e650baa7489e5f11edc2bc0805518babe9d1f20145ad183716b75cf9a91cdcf7",
+              "bytes": 241641
+            }
+          ]
+        },
+        "manylinux_aarch64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "e285ec9eb10243d45d10417178cb2eb76e0cbb184d0aa4378b503489fa12ee78",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__manylinux_aarch64__e285ec9eb102__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "0a946a774802e200ecad00f256cb90fa69b8712ef0ed45875d40c84277007d09",
+              "original_bytes": 393602,
+              "doc_sha256": "08349c81f58499e68ddf2ad7e68fbc8a5999719c1852e1e9f2206c287331c12c",
+              "bytes": 240597
+            }
+          ]
+        },
+        "musllinux_aarch64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl",
+          "wheel_sha256": "e285ec9eb10243d45d10417178cb2eb76e0cbb184d0aa4378b503489fa12ee78",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__musllinux_aarch64__e285ec9eb102__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "0a946a774802e200ecad00f256cb90fa69b8712ef0ed45875d40c84277007d09",
+              "original_bytes": 393602,
+              "doc_sha256": "08349c81f58499e68ddf2ad7e68fbc8a5999719c1852e1e9f2206c287331c12c",
+              "bytes": 240597
+            }
+          ]
+        },
+        "win_amd64": {
+          "wheel_filename": "maturin-1.16.0-py3-none-win_amd64.whl",
+          "wheel_sha256": "9d43a2adf51a2794e907a8f7dbad06eb114d5edb0909c73c1fa9040f15e584e9",
+          "tools": [
+            "cargo-cyclonedx"
+          ],
+          "docs": [
+            {
+              "file": "maturin__1.16.0__win_amd64__9d43a2adf51a__0.cdx.json",
+              "inner_path": "maturin-1.16.0.dist-info/sboms/maturin.cyclonedx.json",
+              "bomFormat": "CycloneDX",
+              "specVersion": "1.5",
+              "original_sha256": "7e2192d7076e8b40d24f2bd945c325c16814dcfbd98c6a2b28b3be436c71861d",
+              "original_bytes": 408860,
+              "doc_sha256": "8fbb74aad1fe7fc9e08cfa99307f8f4ec39a19d3e3be375e76ef1f47d3554926",
+              "bytes": 251990
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "total_packages": 48,
+  "total_wheels": 160,
+  "total_docs": 172
+}

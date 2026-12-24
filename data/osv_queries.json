@@ -1,0 +1,8045 @@
+[
+  {
+    "purl": "pkg:apk/NotpineForGHA/libgcc@14.2.0-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/keyutils-libs@1.6.3-r4",
+    "origin": "repair",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/keyutils@libs-1.6.3-r4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/krb5-libs@1.21.3-r0",
+    "origin": "repair",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/krb5@libs-1.21.3-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libbsd@0.12.2-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libbz2@1.0.8-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libcom_err@1.47.2-r2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libcrypto3@3.5.7-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libdrm@2.4.124-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libgcc@14.2.0-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libgfortran@14.2.0-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libldap@2.6.8-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libmd@1.1.0-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libquadmath@14.2.0-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libsasl@2.1.28-r8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libssl3@3.5.7-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libstdc%2B%2B@14.2.0-r6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libxau@1.0.12-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libxcb@1.17.0-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/libxdmcp@1.1.5-r1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:apk/alpine/openblas@0.3.28-r0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/_pendulum@3.3.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/adler2@2.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aes@0.8.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ahash@0.8.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ahash@0.8.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ahash@0.8.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aho-corasick@1.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aho-corasick@1.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aho-corasick@1.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aliasable@0.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/allocator-api2@0.2.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/allocator-api2@0.2.22",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ambient-authority@0.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ambient-id@0.0.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ammonia@4.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/annotate-snippets@0.11.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstream@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle-parse@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle-query@1.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle-query@1.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle-wincon@3.0.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle-wincon@3.0.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anstyle@1.0.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anyhow@1.0.103",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/anyhow@1.0.104",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ar_archive_writer@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ar_archive_writer@0.5.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arbitrary-chunks@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arc-swap@1.9.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/archery@1.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/archive-trait@0.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arcstr@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/argfile@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arrayvec@0.7.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arwen-codesign@0.0.1-alpha.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/arwen@0.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asn1-rs-derive@0.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asn1-rs-impl@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asn1-rs@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asn1@0.25.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asn1_derive@0.25.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/assert-json-diff@2.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/assert_cmd@2.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/assert_fs@1.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/associative-cache@3.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-html@0.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-ini@0.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-mail-headers@0.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-pubgrub@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-reqwest-middleware@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-reqwest-retry@0.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral-version-ranges@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral_async_http_range_reader@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/astral_async_zip@0.0.24",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/async-broadcast@0.7.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/async-channel@2.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/async-compression@0.4.50",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/async-recursion@1.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/async-trait@0.1.92",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/asyncband@0.7.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/atomic-waker@1.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/autocfg@1.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/autocfg@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/autocfg@1.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aws-lc-rs@1.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/aws-lc-sys@0.47.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/axoasset@2.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/axoprocess@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/axotag@0.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/axoupdater@0.10.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/backon@1.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/base64@0.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/base64@0.22.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/base64@0.23.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/base64ct@1.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bit-set@0.8.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bit-vec@0.8.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bit-vec@0.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitcannon@0.1.0?download_url=file:///source/linux/tokenizers/tokenizers/tokenizers/bitcannon",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitcannon@0.1.0?download_url=file:///source/mac/tokenizers/tokenizers/tokenizers/bitcannon",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitcannon@0.1.0?download_url=file://D:\\a\\tokenizers\\tokenizers\\tokenizers\\bitcannon",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitflags@2.11.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitflags@2.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitflags@2.13.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitflags@2.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitflags@2.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitvec@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bitvec@1.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/blake2@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/blake3@1.8.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/block-buffer@0.10.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/block-buffer@0.12.0",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-qwgh-2vcv-g2f7"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/block-buffer@0.12.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/block-padding@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/block2@0.6.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/borrow-or-share@0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/boxcar@0.2.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bstr@1.12.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bstr@1.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bumpalo@3.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bumpalo@3.20.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bumpalo@3.20.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytecheck@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytecheck@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytecheck_derive@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytecheck_derive@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytecount@0.6.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytemuck@1.25.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytemuck@1.25.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/byteorder-lite@0.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/byteorder@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytes@1.11.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytes@1.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytes@1.12.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bytesize@2.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/bzip2@0.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cab@0.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cachedir@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/camino@1.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/camino@1.2.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cap-primitives@4.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cap-std@4.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-config2@0.1.44",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-cyclonedx@0.5.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-lock@10.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-options@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-platform@0.1.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-platform@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-util@0.2.32",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-xwin@0.23.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo-zigbuild@0.24.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo_metadata@0.18.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cargo_metadata@0.23.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/castaway@0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cbc@0.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cbindgen@0.29.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cc@1.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cc@1.2.57",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cc@1.2.60",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cc@1.2.65",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cc@1.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfb@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfg-if@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfg-if@1.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfg-if@1.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfg_aliases@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cfg_aliases@0.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/chacha20@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/char_str@0.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/charset@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/chumsky@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cipher@0.4.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap@4.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap@4.6.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_builder@4.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_builder@4.6.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete@4.5.58",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete@4.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete@4.6.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete_command@0.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete_nushell@4.5.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_complete_nushell@4.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_derive@4.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_derive@4.6.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_lex@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clap_lex@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/clearscreen@5.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cli-table@0.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cmake@0.1.57",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cmov@0.5.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/colorchoice@1.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/colorchoice@1.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/colored@3.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/compact_str@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/compression-codecs@0.4.45",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/compression-core@0.4.33",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/concurrent-queue@2.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/configparser@3.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/console@0.16.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/console@0.16.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/const-oid@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/const-oid@0.9.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/const-random-macro@0.1.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/const-random@0.1.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/constant_time_eq@0.4.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/constant_time_eq@0.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cookie@0.18.1",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-8wcq-xq25-7fhm",
+      "RUSTSEC-2026-0594"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/cookie_store@0.22.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/core-foundation-sys@0.8.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/core-foundation@0.10.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/core-foundation@0.9.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/countme@3.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cpufeatures@0.2.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cpufeatures@0.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cpufeatures@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crc-catalog@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crc32fast@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crc32fast@1.5.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crc@3.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-channel@0.5.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-deque@0.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-deque@0.8.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-epoch@0.9.18",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0204"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-epoch@0.9.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-epoch@0.9.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-queue@0.3.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-utils@0.8.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-utils@0.8.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam-utils@0.8.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crossbeam@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crunchy@0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crypto-common@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crypto-common@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/crypto-common@0.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-cffi@0.51.1?download_url=file://cryptography-cffi",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-crypto@0.51.1?download_url=file://cryptography-crypto",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-keepalive@0.51.1?download_url=file://cryptography-keepalive",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-key-parsing@0.51.1?download_url=file://cryptography-key-parsing",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-openssl@0.51.1?download_url=file://cryptography-openssl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-rust@0.51.1?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-x509-verification@0.51.1?download_url=file://cryptography-x509-verification",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cryptography-x509@0.51.1?download_url=file://cryptography-x509",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cssparser@0.38.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/csv-core@0.1.13",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/csv@1.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ctrlc@3.5.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ctutils@0.4.2",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0385"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/cyclonedx-bom-macros@0.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/cyclonedx-bom@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dary_heap@0.3.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dashmap@6.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/data-encoding@2.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/data-encoding@2.11.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/deadpool-runtime@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/deadpool@0.12.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/debug-ignore@1.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/der-parser@10.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/der@0.7.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/deranged@0.5.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dialoguer@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/difflib@0.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/digest@0.10.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/digest@0.11.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/digest@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dirs-sys@0.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dirs@6.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/diskus@0.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dispatch2@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/displaydoc@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/displaydoc@0.2.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dlpark@0.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dlv-list@0.5.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/document-features@0.2.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dotenvy@0.15.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/drop_bomb@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dtoa-short@0.3.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dtoa@1.0.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dunce@1.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/dyn-clone@1.0.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/editpe@0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/either@1.15.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/either@1.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/embed-manifest@1.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/encode_unicode@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/encoding_rs@0.8.35",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/encoding_rs_io@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/endi@1.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/enum_dispatch@0.3.13",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/enumflags2@0.7.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/enumflags2_derive@0.7.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/env_logger@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/equivalent@1.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/equivalent@1.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/errno@0.3.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/errno@0.3.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/etcetera@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/event-listener-strategy@0.5.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/event-listener@5.4.1",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0221"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/fancy-regex@0.19.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fastrand@2.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fastrand@2.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fastrand@2.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fat-macho@0.4.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fern@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/filetime@0.2.24",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/filetime@0.2.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/filetime@0.2.29",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/find-msvc-tools@0.1.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/find-msvc-tools@0.1.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/find-msvc-tools@0.1.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fixedbitset@0.5.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/flate2@1.1.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/flate2@1.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/flate2@1.1.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fluent-uri@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fnv@1.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/foldhash@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/foldhash@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/foreign-types-shared@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/foreign-types@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/form_urlencoded@1.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fs-err@3.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fs-err@3.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fs-set-times@0.20.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fs_extra@1.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fsevent-sys@4.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/funty@2.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-channel@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-core@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-executor@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-io@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-lite@2.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-macro@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-sink@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-task@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures-util@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/futures@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/fxhash@0.2.1",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2025-0057"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/gen-lsp-types@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/generic-array@0.14.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/get-size-derive2@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/get-size2@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.2.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.2.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.4.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.4.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/getrandom@0.4.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/gimli@0.34.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/glob@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/glob@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/globset@0.4.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/globset@0.4.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/globwalk@0.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/goblin@0.10.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/goblin@0.10.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/h2@0.4.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashbrown@0.14.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashbrown@0.15.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashbrown@0.16.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashbrown@0.17.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashbrown@0.17.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hashlink@0.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/heck@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/heck@0.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hex@0.4.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hifijson@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hkdf@0.12.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hmac@0.12.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hmac@0.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/homedir@0.3.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/html5ever@0.40.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/http-body-util@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/http-body@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/http-content-range@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/http@1.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/http@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/httparse@1.10.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/httpdate@1.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/humantime@2.3.0",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0542"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/hybrid-array@0.4.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hybrid-array@0.4.13",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hyper-rustls@0.27.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hyper-util@0.1.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/hyper@1.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_collections@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_collections@2.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_collections@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_collections@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locale_core@2.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locale_core@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locale_core@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locid@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locid_transform@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_locid_transform_data@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer@2.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer_data@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer_data@2.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer_data@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_normalizer_data@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties@1.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties@2.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties_data@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties_data@2.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties_data@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_properties_data@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_provider@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_provider@2.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_provider@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_provider@2.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/icu_provider_macros@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/idna@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/idna_adapter@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/idna_adapter@1.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/idna_adapter@1.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ignore@0.4.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ignore@0.4.33",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ignore@0.4.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/image@0.25.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/imperative@1.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/indexmap@2.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/indexmap@2.14.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/indicatif@0.18.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/indicatif@0.18.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/indoc@2.0.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/inotify-sys@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/inotify@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/inout@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/insta@1.49.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/intrusive-collections@0.10.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/inventory@0.3.24",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/io-extras@0.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/io-lifetimes@2.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/io-lifetimes@3.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ipnet@2.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/iri-string@0.7.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/is-macro@0.3.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/is-terminal@0.4.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/is_terminal_polyfill@1.70.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/is_terminal_polyfill@1.70.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itertools@0.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itertools@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itertools@0.15.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoa@1.0.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoa@1.0.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoa@1.0.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoa@1.0.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoa@1.0.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/itoap@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-core@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-core@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-core@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-static@0.2.43",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-static@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-tzdb-platform@0.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-tzdb-platform@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-tzdb@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff-tzdb@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff@0.2.43",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiff@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiter-python@0.21.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiter@0.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiter@0.21.0?download_url=file://../jiter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jiter@0.21.0?download_url=file://..\\jiter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jobserver@0.1.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jobserver@0.1.35",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/jod-thread@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/js-sys@0.3.104",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/js-sys@0.3.77",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/junction@2.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/keyring@3.6.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lazy_static@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lddtree@0.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lexical-parse-float@1.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lexical-parse-integer@1.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lexical-util@1.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libbz2-rs-sys@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.169",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.177",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.185",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.186",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.189",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.190",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libc@0.2.191",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libcst@1.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libcst_derive@1.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libm@0.2.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libmimalloc-sys@0.1.46",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libmimalloc-sys@0.1.49",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/libz-rs-sys@0.5.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/linux-keyutils@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/linux-raw-sys@0.12.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litemap@0.7.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litemap@0.8.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litemap@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litemap@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litemap@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/litrs@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lock_api@0.4.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lock_api@0.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/log@0.4.22",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/log@0.4.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/log@0.4.29",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/log@0.4.35",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lru-slab@0.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lru@0.18.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lsp-server@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lzma-rust2@0.23.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lzma-sys@0.1.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/lzxd@0.2.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mailparse@0.18.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/maplit@1.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/markup5ever@0.40.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/matchers@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/matchit@0.9.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/maturin@1.16.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/maturin@1.16.0?download_url=file://.#src/main.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/maybe-owned@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/md-5@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mem_dbg-derive@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mem_dbg@0.4.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memchr@2.7.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memchr@2.8.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memchr@2.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memchr@2.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memmap2@0.9.10",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0186"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/memmap2@0.9.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memo-map@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/memoffset@0.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/miette-derive@7.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/miette@7.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mimalloc@0.1.49",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mimalloc@0.1.52",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mime@0.3.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mime_guess@2.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/minijinja@2.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/minimal-lexical@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/miniz_oxide@0.8.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/miniz_oxide@0.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mio@1.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mio@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/mio@1.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/miow@0.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/moxcms@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/msi@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/munge@0.4.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/munge_macro@0.4.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/natord@1.0.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/new_debug_unreachable@1.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nh3@0.3.8?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nix@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nix@0.31.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nix@0.32.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/no-panic@0.1.37",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nom@7.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nom@8.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/normpath@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/notify-types@2.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/notify@8.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/notify@8.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nu-ansi-term@0.50.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/nu-ansi-term@0.50.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-bigint-dig@0.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-bigint@0.4.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-bigint@0.4.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-complex@0.4.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-conv@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-conv@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-integer@0.1.46",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-integer@0.1.47",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-iter@0.1.45",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-rational@0.4.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num-traits@0.2.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num@0.4.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/num_cpus@1.17.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2-core-foundation@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2-core-services@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2-encode@4.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2-foundation@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2-metal@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/objc2@0.6.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/object@0.37.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/object@0.38.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/object@0.39.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/oid-registry@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/once_cell@1.21.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/once_cell@1.21.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/once_cell_polyfill@1.70.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/once_cell_polyfill@1.70.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/openssl-macros@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/openssl-probe@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/openssl-sys@0.9.118",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/openssl@0.10.82",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/option-ext@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ordered-float@5.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ordered-multimap@0.7.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ordered-stream@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ordermap@1.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/orjson@3.13.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/os_str_bytes@6.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/os_str_bytes@7.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ouroboros@0.18.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ouroboros_macro@0.18.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/owo-colors@4.4.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/papaya@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/parking@2.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/parking_lot@0.12.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/parking_lot@0.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/parking_lot_core@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/parking_lot_core@0.9.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/partition@0.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/paste@1.0.15",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2024-0436"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/pastey@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/path-absolutize@4.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/path-dedot@4.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/path-slash@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pathdiff@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pbkdf2@0.12.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/peg-macros@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/peg-runtime@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/peg@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pem-rfc7468@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pem@4.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pep440_rs@0.7.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pep508_rs@0.9.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/percent-encoding@2.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pest@2.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pest_derive@2.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pest_generator@2.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pest_meta@2.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/petgraph@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf@0.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_codegen@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_codegen@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_generator@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_generator@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_macros@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_shared@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_shared@0.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/phf_shared@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pin-project-internal@1.1.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pin-project-lite@0.2.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pin-project-lite@0.2.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pin-project@1.1.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkcs1@0.7.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkcs5@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkcs8@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkg-config@0.3.32",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkg-config@0.3.33",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pkg-config@0.3.34",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/plain@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/platform-info@2.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/portable-atomic@1.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/portable-atomic@1.15.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/portable-atomic@1.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/potential_utf@0.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/potential_utf@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/potential_utf@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/potential_utf@0.1.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/powerfmt@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ppv-lite86@0.2.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/precomputed-hash@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/predicates-core@1.0.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/predicates-tree@1.0.13",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/predicates@3.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/prefetch-index@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/priority-queue@2.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro-crate@3.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro2-diagnostics@0.10.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro2@1.0.103",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro2@1.0.106",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro2@1.0.107",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/proc-macro2@1.0.81",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/psm@0.1.30",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/psm@0.1.32",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ptr_hash@2.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ptr_meta@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ptr_meta_derive@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/purl@0.1.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pxfm@0.1.28",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pydantic-core@2.50.5?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-build-config@0.28.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-build-config@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-build-config@0.29.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-build-config@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-ffi@0.28.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-ffi@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-ffi@0.29.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-ffi@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-introspection@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros-backend@0.28.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros-backend@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros-backend@0.29.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros-backend@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros@0.28.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros@0.29.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3-macros@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3@0.28.3",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-36hh-v3qg-5jq4",
+      "GHSA-chgr-c6px-7xpp",
+      "RUSTSEC-2026-0176",
+      "RUSTSEC-2026-0177"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/pyo3@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3@0.29.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyo3@0.30.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/pyproject-toml@0.13.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/python-pkginfo@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quick-xml@0.42.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quinn-proto@0.11.18",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0523",
+      "RUSTSEC-2026-0524"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/quinn-udp@0.5.15",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0538"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/quinn@0.11.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quote@1.0.42",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quote@1.0.44",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quote@1.0.45",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quote@1.0.47",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/quoted_printable@0.5.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/r-efi@5.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/r-efi@6.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/radium@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rancor@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand@0.10.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand@0.10.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand@0.8.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand@0.8.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_chacha@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_chacha@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_core@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_core@0.10.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_core@0.6.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rand_pcg@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rayon-core@1.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rayon@1.12.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rcgen@0.14.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rdst@0.20.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ref-cast-impl@1.0.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ref-cast-impl@1.0.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ref-cast@1.0.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ref-cast@1.0.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reflink-copy@0.1.29",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reflink-copy@0.1.33",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-automata@0.3.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-automata@0.4.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-automata@0.4.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-automata@0.4.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-syntax@0.7.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-syntax@0.8.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-syntax@0.8.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex-syntax@0.8.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex@1.12.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/regex@1.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rend@0.5.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-aws-core@3.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-aws-v4@3.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-azure-storage@3.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-command-execute-tokio@3.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-core@3.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-file-read-tokio@3.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-google@3.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign-http-send-reqwest@4.0.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqsign@0.20.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/reqwest@0.13.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/retry-policies@0.5.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rfc2047-decoder@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ring@0.17.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rkyv@0.8.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rkyv_derive@0.8.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rmp-serde@1.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rmp@0.8.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rpds-py@2026.9.1?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rpds@1.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rsa@0.9.10",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-c38w-74pg-36hr",
+      "RUSTSEC-2023-0071"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/ruff@0.17.8?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff@0.17.8?download_url=file://.#src/main.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_annotate_snippets@0.0.25?download_url=file://../ruff_annotate_snippets",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_annotate_snippets@0.0.25?download_url=file://..\\ruff_annotate_snippets",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_cache@0.0.25?download_url=file://../ruff_cache",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_cache@0.0.25?download_url=file://..\\ruff_cache",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_command_line@0.0.25?download_url=file://../ruff_command_line",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_command_line@0.0.25?download_url=file://..\\ruff_command_line",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_db@0.0.25?download_url=file://../ruff_db",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_db@0.0.25?download_url=file://..\\ruff_db",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_diagnostics@0.0.25?download_url=file://../ruff_diagnostics",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_diagnostics@0.0.25?download_url=file://..\\ruff_diagnostics",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_formatter@0.0.25?download_url=file://../ruff_formatter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_formatter@0.0.25?download_url=file://..\\ruff_formatter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_graph@0.0.25?download_url=file://../ruff_graph",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_graph@0.0.25?download_url=file://..\\ruff_graph",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_index@0.0.25?download_url=file://../ruff_index",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_index@0.0.25?download_url=file://..\\ruff_index",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_linter@0.17.8?download_url=file://../ruff_linter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_linter@0.17.8?download_url=file://..\\ruff_linter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_macros@0.0.25?download_url=file://../ruff_macros",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_macros@0.0.25?download_url=file://..\\ruff_macros",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_markdown@0.0.25?download_url=file://../ruff_markdown",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_markdown@0.0.25?download_url=file://..\\ruff_markdown",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_memory_usage@0.0.25?download_url=file://../ruff_memory_usage",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_memory_usage@0.0.25?download_url=file://..\\ruff_memory_usage",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_notebook@0.0.25?download_url=file://../ruff_notebook",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_notebook@0.0.25?download_url=file://..\\ruff_notebook",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_options_metadata@0.0.25?download_url=file://../ruff_options_metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_options_metadata@0.0.25?download_url=file://..\\ruff_options_metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_ast@0.0.25?download_url=file://../ruff_python_ast",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_ast@0.0.25?download_url=file://..\\ruff_python_ast",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_codegen@0.0.25?download_url=file://../ruff_python_codegen",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_codegen@0.0.25?download_url=file://..\\ruff_python_codegen",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_edits@0.0.25?download_url=file://../ruff_python_edits",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_edits@0.0.25?download_url=file://..\\ruff_python_edits",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_formatter@0.0.25?download_url=file://../ruff_python_formatter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_formatter@0.0.25?download_url=file://..\\ruff_python_formatter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_importer@0.0.25?download_url=file://../ruff_python_importer",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_importer@0.0.25?download_url=file://..\\ruff_python_importer",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_index@0.0.25?download_url=file://../ruff_python_index",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_index@0.0.25?download_url=file://..\\ruff_python_index",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_literal@0.0.25?download_url=file://../ruff_python_literal",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_literal@0.0.25?download_url=file://..\\ruff_python_literal",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_parser@0.0.25?download_url=file://../ruff_python_parser",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_parser@0.0.25?download_url=file://..\\ruff_python_parser",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_semantic@0.0.25?download_url=file://../ruff_python_semantic",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_semantic@0.0.25?download_url=file://..\\ruff_python_semantic",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_stdlib@0.0.25?download_url=file://../ruff_python_stdlib",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_stdlib@0.0.25?download_url=file://..\\ruff_python_stdlib",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_trivia@0.0.25?download_url=file://../ruff_python_trivia",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_python_trivia@0.0.25?download_url=file://..\\ruff_python_trivia",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_ranged_value@0.0.25?download_url=file://../ruff_ranged_value",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_ranged_value@0.0.25?download_url=file://..\\ruff_ranged_value",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_server@0.0.25?download_url=file://../ruff_server",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_server@0.0.25?download_url=file://..\\ruff_server",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_source_file@0.0.25?download_url=file://../ruff_source_file",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_source_file@0.0.25?download_url=file://..\\ruff_source_file",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_text_size@0.0.25?download_url=file://../ruff_text_size",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_text_size@0.0.25?download_url=file://..\\ruff_text_size",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_unicode_names2@0.0.25?download_url=file://../ruff_unicode_names2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_unicode_names2@0.0.25?download_url=file://..\\ruff_unicode_names2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_unicode_names2_generator@0.0.25?download_url=file://../ruff_unicode_names2_generator",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_unicode_names2_generator@0.0.25?download_url=file://..\\ruff_unicode_names2_generator",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_workspace@0.0.25?download_url=file://../ruff_workspace",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruff_workspace@0.0.25?download_url=file://..\\ruff_workspace",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rust-ini@0.21.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rust-stemmers@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustc-hash@2.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustc-hash@2.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustc_version@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustflags@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rusticata-macros@4.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustix-linux-procfs@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustix@1.1.4",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0486"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/rustix@1.1.5",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0486"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/rustix@1.1.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-native-certs@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-native-certs@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-pki-types@1.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-pki-types@1.16.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-platform-verifier@0.6.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-platform-verifier@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-webpki@0.103.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls-webpki@0.103.17",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustls@0.23.46",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustversion@1.0.22",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/rustversion@1.0.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ruzstd@0.8.2",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0344"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/ryu@1.0.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ryu@1.0.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/safe_arch@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/safetensors-python@0.8.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/safetensors@0.8.0?download_url=file:///source/linux/safetensors/safetensors/safetensors",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/safetensors@0.8.0?download_url=file:///source/mac/safetensors/safetensors/safetensors",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/safetensors@0.8.0?download_url=file://D:\\a\\safetensors\\safetensors\\safetensors",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/salsa-macro-rules@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/salsa-macros@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/salsa20@0.10.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/salsa@0.29.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/same-file@1.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/schannel@0.1.29",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/schemars@1.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/schemars_derive@1.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/scopeguard@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/scroll@0.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/scroll_derive@0.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/scrypt@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/seahash@4.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/secrecy@0.10.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/secret-service@5.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/security-framework-sys@2.17.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/security-framework@3.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/seize@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/self-replace@1.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/self_cell@1.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/semver@1.0.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/semver@1.0.28",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde@1.0.228",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde@1.0.229",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde@1.0.230",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_core@1.0.228",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_core@1.0.229",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_core@1.0.230",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_derive@1.0.228",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_derive@1.0.229",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_derive@1.0.230",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_derive_internals@0.30.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_ignored@0.1.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_json@1.0.150",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/serde_json@1.0.151",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/serde_json@1.0.154",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/serde_json@1.0.157",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_repr@0.1.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_spanned@0.6.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_spanned@1.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_spanned@1.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/serde_urlencoded@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/sha1@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/sha2@0.10.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/sha2@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/sharded-slab@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/shell-escape@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/shell-words@1.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/shellexpand@3.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/shlex@1.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/shlex@2.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/signal-hook-registry@1.4.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/signature@2.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/simd-adler32@0.3.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/simd-adler32@0.3.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/simdutf8@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/similar@2.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/similar@3.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/siphasher@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/siphasher@1.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/siphasher@1.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/slab@0.4.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/smallvec@1.15.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/smallvec@1.15.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/smallvec@1.16.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/smallvec@1.16.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/smawk@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/snafu-derive@0.9.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/snafu@0.9.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/socket2@0.6.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/socks@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/spdx@0.13.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/spdx@0.13.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/speedate@0.18.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/spin@0.9.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/spki@0.7.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/spm_precompiled@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/stable_deref_trait@1.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/stable_deref_trait@1.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/stacker@0.1.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/stacker@0.1.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/static_assertions@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/string_cache@0.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/string_cache_codegen@0.11.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/strip-ansi-escapes@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/strsim@0.11.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/strum@0.28.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/strum_macros@0.28.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/subtle@2.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/supports-hyperlinks@3.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.111",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.117",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.118",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.119",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.60",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@2.0.82",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@3.0.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@3.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/syn@3.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/sync_wrapper@1.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/synstructure@0.13.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/synstructure@0.13.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/synstructure@0.14.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/system-configuration-sys@0.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/system-configuration@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tap@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tar-codec@0.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tar-framing@0.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tar@0.4.46",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/target-lexicon@0.13.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/target-lexicon@0.13.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/target-lexicon@0.13.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/target-lexicon@0.13.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tempfile@3.27.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tendril@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/termcolor@1.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/terminal_size@0.4.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/terminfo@0.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/termtree@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/textwrap@0.16.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/textwrap@0.16.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thin-vec@0.2.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror-impl@1.0.69",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror-impl@2.0.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror-impl@2.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror@1.0.69",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror@2.0.18",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thiserror@2.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/thread_local@1.1.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tikv-jemalloc-sys@0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tikv-jemallocator@0.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/time-core@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/time-macros@0.2.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/time@0.3.47",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tiny-keccak@2.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinystr@0.7.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinystr@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinystr@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinystr@0.8.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinyvec@1.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinyvec@1.11.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinyvec@1.13.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tinyvec_macros@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-convert@0.1.0?download_url=file:///source/linux/tokenizers/tokenizers/tokenizers/tk-convert",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-convert@0.1.0?download_url=file:///source/mac/tokenizers/tokenizers/tokenizers/tk-convert",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-convert@0.1.0?download_url=file://D:\\a\\tokenizers\\tokenizers\\tokenizers\\tk-convert",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-encode@0.1.0?download_url=file:///source/linux/tokenizers/tokenizers/tokenizers/tk-encode",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-encode@0.1.0?download_url=file:///source/mac/tokenizers/tokenizers/tokenizers/tk-encode",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-encode@0.1.0?download_url=file://D:\\a\\tokenizers\\tokenizers\\tokenizers\\tk-encode",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-serialize@0.1.0?download_url=file:///source/linux/tokenizers/tokenizers/tokenizers/tk-serialize",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-serialize@0.1.0?download_url=file:///source/mac/tokenizers/tokenizers/tokenizers/tk-serialize",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tk-serialize@0.1.0?download_url=file://D:\\a\\tokenizers\\tokenizers\\tokenizers\\tk-serialize",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokenizers-python@1.0.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokenizers@1.0.0?download_url=file:///source/linux/tokenizers/tokenizers/tokenizers",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokenizers@1.0.0?download_url=file:///source/mac/tokenizers/tokenizers/tokenizers",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokenizers@1.0.0?download_url=file://D:\\a\\tokenizers\\tokenizers\\tokenizers",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokio-macros@2.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokio-rustls@0.26.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokio-stream@0.1.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokio-util@0.7.20",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tokio@1.54.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml@0.8.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml@0.9.12+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml@1.1.2+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml@1.2.1+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_datetime@0.6.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_datetime@0.7.5+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_datetime@1.1.1+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_datetime@1.1.3+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_edit@0.22.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_edit@0.25.11+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_edit@0.25.19+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_parser@1.1.2+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_parser@1.1.5+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_write@0.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_writer@1.1.1+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/toml_writer@1.2.0+spec-1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tower-http@0.6.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tower-layer@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tower-service@0.3.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tower@0.5.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-attributes@0.1.31",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-core@0.1.36",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-log@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-serde@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-subscriber@0.3.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing-tree@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/tracing@0.1.44",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/triomphe@0.1.16",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/try-lock@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/twox-hash@2.1.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_module_resolver@0.0.25?download_url=file://../ty_module_resolver",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_module_resolver@0.0.25?download_url=file://..\\ty_module_resolver",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_site_packages@0.0.25?download_url=file://../ty_site_packages",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_site_packages@0.0.25?download_url=file://..\\ty_site_packages",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_static@0.0.25?download_url=file://../ty_static",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ty_static@0.0.25?download_url=file://..\\ty_static",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/typed-arena@2.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/typed-path@0.12.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/typed-path@0.13.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/typenum@1.20.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/typenum@1.20.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ucd-trie@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicase@2.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-ident@1.0.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-ident@1.0.22",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-ident@1.0.24",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-ident@1.0.26",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-ident@1.0.27",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-linebreak@0.1.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-normalization@0.1.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-segmentation@1.13.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-segmentation@1.13.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-width@0.1.14",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-width@0.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-width@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode-xid@0.2.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unicode_categories@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unit-prefix@0.5.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unscanny@0.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/untrusted@0.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/untrusted@0.9.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/unwinding@0.2.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ureq-proto@0.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/ureq@3.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/url@2.5.8",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0592"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/urlencoding@2.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf16_iter@1.0.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf8-zero@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf8_iter@1.0.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf8_iter@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf8parse@0.2.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/utf_types@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uuid@1.23.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uuid@1.23.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uuid@1.29.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-audit-operations@0.0.110?download_url=file://../uv-audit-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-audit-operations@0.0.110?download_url=file://..\\uv-audit-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-audit@0.0.110?download_url=file://../uv-audit",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-audit@0.0.110?download_url=file://..\\uv-audit",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-auth@0.0.110?download_url=file://../uv-auth",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-auth@0.0.110?download_url=file://..\\uv-auth",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-bin-install@0.0.110?download_url=file://../uv-bin-install",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-bin-install@0.0.110?download_url=file://..\\uv-bin-install",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-backend@0.0.110?download_url=file://../uv-build-backend",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-backend@0.0.110?download_url=file://..\\uv-build-backend",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-commands@0.0.110?download_url=file://../uv-build-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-commands@0.0.110?download_url=file://..\\uv-build-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-frontend@0.0.110?download_url=file://../uv-build-frontend",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-build-frontend@0.0.110?download_url=file://..\\uv-build-frontend",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache-info@0.0.110?download_url=file://../uv-cache-info",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache-info@0.0.110?download_url=file://..\\uv-cache-info",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache-key@0.0.110?download_url=file://../uv-cache-key",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache-key@0.0.110?download_url=file://..\\uv-cache-key",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache@0.0.110?download_url=file://../uv-cache",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cache@0.0.110?download_url=file://..\\uv-cache",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cli@0.0.110?download_url=file://../uv-cli",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-cli@0.0.110?download_url=file://..\\uv-cli",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-client@0.0.110?download_url=file://../uv-client",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-client@0.0.110?download_url=file://..\\uv-client",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-command-support@0.0.110?download_url=file://../uv-command-support",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-command-support@0.0.110?download_url=file://..\\uv-command-support",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-configuration@0.0.110?download_url=file://../uv-configuration",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-configuration@0.0.110?download_url=file://..\\uv-configuration",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-console@0.0.110?download_url=file://../uv-console",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-console@0.0.110?download_url=file://..\\uv-console",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-dirs@0.0.110?download_url=file://../uv-dirs",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-dirs@0.0.110?download_url=file://..\\uv-dirs",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-dispatch@0.0.110?download_url=file://../uv-dispatch",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-dispatch@0.0.110?download_url=file://..\\uv-dispatch",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution-filename@0.0.110?download_url=file://../uv-distribution-filename",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution-filename@0.0.110?download_url=file://..\\uv-distribution-filename",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution-types@0.0.110?download_url=file://../uv-distribution-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution-types@0.0.110?download_url=file://..\\uv-distribution-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution@0.0.110?download_url=file://../uv-distribution",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-distribution@0.0.110?download_url=file://..\\uv-distribution",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-environment-operations@0.0.110?download_url=file://../uv-environment-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-environment-operations@0.0.110?download_url=file://..\\uv-environment-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-errors@0.0.110?download_url=file://../uv-errors",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-errors@0.0.110?download_url=file://..\\uv-errors",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-extract@0.0.110?download_url=file://../uv-extract",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-extract@0.0.110?download_url=file://..\\uv-extract",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-fastid@0.0.110?download_url=file://../uv-fastid",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-fastid@0.0.110?download_url=file://..\\uv-fastid",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-flags@0.0.110?download_url=file://../uv-flags",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-flags@0.0.110?download_url=file://..\\uv-flags",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-fs@0.0.110?download_url=file://../uv-fs",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-fs@0.0.110?download_url=file://..\\uv-fs",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-git-types@0.0.110?download_url=file://../uv-git-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-git-types@0.0.110?download_url=file://..\\uv-git-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-git@0.0.110?download_url=file://../uv-git",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-git@0.0.110?download_url=file://..\\uv-git",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-globfilter@0.0.110?download_url=file://../uv-globfilter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-globfilter@0.0.110?download_url=file://..\\uv-globfilter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-install-operations@0.0.110?download_url=file://../uv-install-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-install-operations@0.0.110?download_url=file://..\\uv-install-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-install-wheel@0.0.110?download_url=file://../uv-install-wheel",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-install-wheel@0.0.110?download_url=file://..\\uv-install-wheel",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-installer@0.0.110?download_url=file://../uv-installer",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-installer@0.0.110?download_url=file://..\\uv-installer",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-keyring@0.0.110?download_url=file://../uv-keyring",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-keyring@0.0.110?download_url=file://..\\uv-keyring",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-lock-operations@0.0.110?download_url=file://../uv-lock-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-lock-operations@0.0.110?download_url=file://..\\uv-lock-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-lock@0.0.110?download_url=file://../uv-lock",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-lock@0.0.110?download_url=file://..\\uv-lock",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-logging@0.0.110?download_url=file://../uv-logging",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-logging@0.0.110?download_url=file://..\\uv-logging",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-macros@0.0.110?download_url=file://../uv-macros",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-macros@0.0.110?download_url=file://..\\uv-macros",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-metadata@0.0.110?download_url=file://../uv-metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-metadata@0.0.110?download_url=file://..\\uv-metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-netrc@0.0.110?download_url=file://../uv-netrc",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-netrc@0.0.110?download_url=file://..\\uv-netrc",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-normalize@0.0.110?download_url=file://../uv-normalize",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-normalize@0.0.110?download_url=file://..\\uv-normalize",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-once-map@0.0.110?download_url=file://../uv-once-map",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-once-map@0.0.110?download_url=file://..\\uv-once-map",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-options-metadata@0.0.110?download_url=file://../uv-options-metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-options-metadata@0.0.110?download_url=file://..\\uv-options-metadata",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pep440@0.0.110?download_url=file://../uv-pep440",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pep440@0.0.110?download_url=file://..\\uv-pep440",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pep508@0.0.110?download_url=file://../uv-pep508",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pep508@0.0.110?download_url=file://..\\uv-pep508",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-performance-memory-allocator@0.0.110?download_url=file://../uv-performance-memory-allocator",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-performance-memory-allocator@0.0.110?download_url=file://..\\uv-performance-memory-allocator",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pip-commands@0.0.110?download_url=file://../uv-pip-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pip-commands@0.0.110?download_url=file://..\\uv-pip-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-platform-tags@0.0.110?download_url=file://../uv-platform-tags",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-platform-tags@0.0.110?download_url=file://..\\uv-platform-tags",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-platform@0.0.110?download_url=file://../uv-platform",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-platform@0.0.110?download_url=file://..\\uv-platform",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-preview@0.0.110?download_url=file://../uv-preview",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-preview@0.0.110?download_url=file://..\\uv-preview",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-project-commands@0.0.110?download_url=file://../uv-project-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-project-commands@0.0.110?download_url=file://..\\uv-project-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-project-edit@0.0.110?download_url=file://../uv-project-edit",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-project-edit@0.0.110?download_url=file://..\\uv-project-edit",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-publish-commands@0.0.110?download_url=file://../uv-publish-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-publish-commands@0.0.110?download_url=file://..\\uv-publish-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-publish@0.0.110?download_url=file://../uv-publish",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-publish@0.0.110?download_url=file://..\\uv-publish",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pypi-types@0.0.110?download_url=file://../uv-pypi-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-pypi-types@0.0.110?download_url=file://..\\uv-pypi-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-commands@0.0.110?download_url=file://../uv-python-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-commands@0.0.110?download_url=file://..\\uv-python-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-discovery@0.0.110?download_url=file://../uv-python-discovery",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-discovery@0.0.110?download_url=file://..\\uv-python-discovery",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-interpreter@0.0.110?download_url=file://../uv-python-interpreter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-interpreter@0.0.110?download_url=file://..\\uv-python-interpreter",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-managed@0.0.110?download_url=file://../uv-python-managed",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-managed@0.0.110?download_url=file://..\\uv-python-managed",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-types@0.0.110?download_url=file://../uv-python-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-python-types@0.0.110?download_url=file://..\\uv-python-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-redacted@0.0.110?download_url=file://../uv-redacted",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-redacted@0.0.110?download_url=file://..\\uv-redacted",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-requirements-txt@0.0.110?download_url=file://../uv-requirements-txt",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-requirements-txt@0.0.110?download_url=file://..\\uv-requirements-txt",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-requirements@0.0.110?download_url=file://../uv-requirements",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-requirements@0.0.110?download_url=file://..\\uv-requirements",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolve-operations@0.0.110?download_url=file://../uv-resolve-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolve-operations@0.0.110?download_url=file://..\\uv-resolve-operations",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolver-types@0.0.110?download_url=file://../uv-resolver-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolver-types@0.0.110?download_url=file://..\\uv-resolver-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolver@0.0.110?download_url=file://../uv-resolver",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-resolver@0.0.110?download_url=file://..\\uv-resolver",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-scripts@0.0.110?download_url=file://../uv-scripts",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-scripts@0.0.110?download_url=file://..\\uv-scripts",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-settings@0.0.110?download_url=file://../uv-settings",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-settings@0.0.110?download_url=file://..\\uv-settings",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-shell@0.0.110?download_url=file://../uv-shell",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-shell@0.0.110?download_url=file://..\\uv-shell",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-sigstore@0.0.108?download_url=file://../uv-sigstore",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-sigstore@0.0.108?download_url=file://..\\uv-sigstore",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-small-str@0.0.110?download_url=file://../uv-small-str",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-small-str@0.0.110?download_url=file://..\\uv-small-str",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-state@0.0.110?download_url=file://../uv-state",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-state@0.0.110?download_url=file://..\\uv-state",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-static@0.0.110?download_url=file://../uv-static",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-static@0.0.110?download_url=file://..\\uv-static",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-test@0.0.110?download_url=file://../uv-test",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-test@0.0.110?download_url=file://..\\uv-test",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-threads@0.0.110?download_url=file://../uv-threads",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-threads@0.0.110?download_url=file://..\\uv-threads",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-toml@0.0.110?download_url=file://../uv-toml",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-toml@0.0.110?download_url=file://..\\uv-toml",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-tool-commands@0.0.110?download_url=file://../uv-tool-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-tool-commands@0.0.110?download_url=file://..\\uv-tool-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-tool@0.0.110?download_url=file://../uv-tool",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-tool@0.0.110?download_url=file://..\\uv-tool",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-torch@0.0.110?download_url=file://../uv-torch",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-torch@0.0.110?download_url=file://..\\uv-torch",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-trampoline-builder@0.0.110?download_url=file://../uv-trampoline-builder",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-trampoline-builder@0.0.110?download_url=file://..\\uv-trampoline-builder",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-types@0.0.110?download_url=file://../uv-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-types@0.0.110?download_url=file://..\\uv-types",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-unix@0.0.110?download_url=file://../uv-unix",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-version@0.14.0?download_url=file://../uv-version",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-version@0.14.0?download_url=file://..\\uv-version",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-virtualenv@0.0.110?download_url=file://../uv-virtualenv",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-virtualenv@0.0.110?download_url=file://..\\uv-virtualenv",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-warnings@0.0.110?download_url=file://../uv-warnings",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-warnings@0.0.110?download_url=file://..\\uv-warnings",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-windows@0.0.110?download_url=file://..\\uv-windows",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-workspace-commands@0.0.110?download_url=file://../uv-workspace-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-workspace-commands@0.0.110?download_url=file://..\\uv-workspace-commands",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-workspace@0.0.110?download_url=file://../uv-workspace",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv-workspace@0.0.110?download_url=file://..\\uv-workspace",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv@0.14.0?download_url=file://.#src/bin/uv.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv@0.14.0?download_url=file://.#src/bin/uvw.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv@0.14.0?download_url=file://.#src/bin/uvx.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/uv@0.14.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/validator@0.19.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/vcpkg@0.2.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/version-ranges@0.1.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/version-ranges@0.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/version_check@0.9.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/versions@7.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/vte@0.14.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wait-timeout@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/walkdir@2.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/want@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasi@0.14.2+wasi-0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-backend@0.2.100",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-macro-support@0.2.100",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-macro-support@0.2.127",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-macro@0.2.100",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-macro@0.2.127",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-shared@0.2.100",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen-shared@0.2.127",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen@0.2.100",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wasm-bindgen@0.2.127",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/watchfiles_rust_notify@1.3.0?download_url=file://.#src/lib.rs",
+    "origin": "nested",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/web-time@1.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/web_atoms@0.3.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/webpki-root-certs@1.0.12",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/webpki-roots@1.0.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/which@8.0.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/which@8.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wide@1.7.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/widestring@1.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wild@2.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winapi-util@0.1.11",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winapi-util@0.1.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winapi@0.3.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-collections@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-collections@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-core@0.61.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-core@0.62.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-future@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-future@0.3.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-implement@0.60.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-interface@0.59.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-link@0.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-link@0.100.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-link@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-numerics@0.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-numerics@0.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-registry@0.5.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-result@0.3.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-result@0.4.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-strings@0.4.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-strings@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-sys@0.52.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-sys@0.59.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-sys@0.60.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-sys@0.61.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-targets@0.52.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-targets@0.53.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-targets@0.53.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-threading@0.1.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-threading@0.2.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows-version@0.100.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows@0.61.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows@0.62.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows_x86_64_msvc@0.52.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows_x86_64_msvc@0.53.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/windows_x86_64_msvc@0.53.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winnow@0.7.13",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winnow@0.7.15",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winnow@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winnow@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winnow@1.0.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/winx@0.36.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wiremock@0.6.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wit-bindgen-rt@0.39.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/write16@1.0.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/writeable@0.5.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/writeable@0.6.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/writeable@0.6.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/writeable@0.6.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/wyz@0.5.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/x509-parser@0.18.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xattr@1.6.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xml-rs@0.8.28",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xwin@0.10.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xxhash-rust@0.8.19",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xxhash-rust@0.8.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/xz2@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yada@0.7.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yansi@1.0.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yasna@0.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke-derive@0.7.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke-derive@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke-derive@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke-derive@0.8.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke@0.7.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke@0.8.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke@0.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/yoke@0.8.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zbus@5.15.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zbus_macros@5.15.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zbus_names@4.3.2",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0371"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zerocopy-derive@0.8.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy-derive@0.8.56",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy-derive@0.8.63",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy-derive@0.8.66",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy@0.8.25",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy@0.8.56",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy@0.8.63",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerocopy@0.8.66",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom-derive@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom-derive@0.1.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom-derive@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom-derive@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom@0.1.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom@0.1.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom@0.1.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerofrom@0.1.8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zeroize@1.8.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zeroize@1.9.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zeroize_derive@1.5.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerotrie@0.2.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerotrie@0.2.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerotrie@0.2.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec-derive@0.10.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec-derive@0.11.2",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec-derive@0.11.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec-derive@0.11.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec@0.10.4",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec@0.11.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec@0.11.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zerovec@0.11.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zip@8.6.0",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-8hxf-qr8p-62x4",
+      "GHSA-9hj8-73fh-9963",
+      "GHSA-hjqx-j4rw-g7xv",
+      "GHSA-m665-v7pm-7grj",
+      "GHSA-q7v9-x93c-xqv3",
+      "RUSTSEC-2026-0367",
+      "RUSTSEC-2026-0368",
+      "RUSTSEC-2026-0369",
+      "RUSTSEC-2026-0429",
+      "RUSTSEC-2026-0545",
+      "RUSTSEC-2026-0546",
+      "RUSTSEC-2026-0547",
+      "RUSTSEC-2026-0548"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zip@9.1.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zip@9.6.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zlib-rs@0.5.5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zlib-rs@0.6.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zlib-rs@0.6.9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zmij@1.0.10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zmij@1.0.21",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zmij@1.0.23",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zmij@1.0.6",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zopfli@0.8.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zstd-safe@7.2.4",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0395",
+      "RUSTSEC-2026-0396",
+      "RUSTSEC-2026-0397",
+      "RUSTSEC-2026-0398",
+      "RUSTSEC-2026-0399",
+      "RUSTSEC-2026-0400",
+      "RUSTSEC-2026-0401",
+      "RUSTSEC-2026-0402",
+      "RUSTSEC-2026-0403",
+      "RUSTSEC-2026-0404",
+      "RUSTSEC-2026-0405",
+      "RUSTSEC-2026-0406"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zstd-safe@8.0.0",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0395",
+      "RUSTSEC-2026-0396",
+      "RUSTSEC-2026-0397",
+      "RUSTSEC-2026-0398",
+      "RUSTSEC-2026-0399",
+      "RUSTSEC-2026-0400",
+      "RUSTSEC-2026-0401",
+      "RUSTSEC-2026-0402",
+      "RUSTSEC-2026-0403",
+      "RUSTSEC-2026-0404",
+      "RUSTSEC-2026-0405",
+      "RUSTSEC-2026-0406"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zstd-safe@8.2.0",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zstd-sys@2.1.0+zstd.1.5.7",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0410"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zstd-sys@2.1.2+zstd.1.5.7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zstd@0.13.3",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0391"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zstd@0.14.0",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0391"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zstd@0.14.3",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:cargo/zvariant@5.11.0",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0370"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zvariant_derive@5.11.0",
+    "origin": "component",
+    "recorded_ids": [
+      "RUSTSEC-2026-0372"
+    ]
+  },
+  {
+    "purl": "pkg:cargo/zvariant_utils@3.3.1",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:generic/openssl@4.1.1?download_url=https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/av@19.1.0?file_name=av-19.1.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/bcrypt@5.1.0?file_name=bcrypt-5.1.0-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/bcrypt@5.1.0?file_name=bcrypt-5.1.0-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cbor2@6.3.0?file_name=cbor2-6.3.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cbor2@6.3.0?file_name=cbor2-6.3.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cchardet@2.5.0?file_name=cchardet-2.5.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cchardet@2.5.0?file_name=cchardet-2.5.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/contourpy@1.4.0?file_name=contourpy-1.4.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/contourpy@1.4.0?file_name=contourpy-1.4.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cryptography@51.0.1?file_name=cryptography-51.0.1-cp311-abi3-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/cryptography@51.0.1?file_name=cryptography-51.0.1-cp311-abi3-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/greenlet@3.5.6?file_name=greenlet-3.5.6-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/greenlet@3.5.6?file_name=greenlet-3.5.6-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/kiwisolver@1.5.1?file_name=kiwisolver-1.5.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/kiwisolver@1.5.1?file_name=kiwisolver-1.5.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/levenshtein@0.28.0?file_name=levenshtein-0.28.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/levenshtein@0.28.0?file_name=levenshtein-0.28.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/matplotlib@3.11.2?file_name=matplotlib-3.11.2-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/netcdf4@1.7.6?file_name=netcdf4-1.7.6-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/netcdf4@1.7.6?file_name=netcdf4-1.7.6-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/numba@0.68.1?file_name=numba-0.68.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/numba@0.68.1?file_name=numba-0.68.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/numpy@2.5.5?file_name=numpy-2.5.5-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/numpy@2.5.5?file_name=numpy-2.5.5-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/opencv_python_headless@5.1.0.95?file_name=opencv_python_headless-5.1.0.95-cp37-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/opencv_python_headless@5.1.0.95?file_name=opencv_python_headless-5.1.0.95-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pandas@3.1.2?file_name=pandas-3.1.2-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pandas@3.1.2?file_name=pandas-3.1.2-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._avif",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imaging",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingcms",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingft",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmath",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingmorph",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._imagingtk",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0#c-ext/PIL._webp",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0?file_name=pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0?file_name=pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0?file_name=pillow-13.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/pillow@13.0.0?file_name=pillow-13.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/preshed@3.0.16?file_name=preshed-3.0.16-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/preshed@3.0.16?file_name=preshed-3.0.16-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg2_binary@2.9.13?file_name=psycopg2_binary-2.9.13-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg2_binary@2.9.13?file_name=psycopg2_binary-2.9.13-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg2_binary@2.9.13?file_name=psycopg2_binary-2.9.13-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg2_binary@2.9.13?file_name=psycopg2_binary-2.9.13-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg_binary@3.3.10?file_name=psycopg_binary-3.3.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg_binary@3.3.10?file_name=psycopg_binary-3.3.10-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg_binary@3.3.10?file_name=psycopg_binary-3.3.10-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/psycopg_binary@3.3.10?file_name=psycopg_binary-3.3.10-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyarrow@27.0.0?file_name=pyarrow-27.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyarrow@27.0.0?file_name=pyarrow-27.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pygit2@1.21.1?file_name=pygit2-1.21.1-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pygit2@1.21.1?file_name=pygit2-1.21.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyodbc@5.5.0?file_name=pyodbc-5.5.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyodbc@5.5.0?file_name=pyodbc-5.5.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pypdfium2@5.16.0?file_name=pypdfium2-5.16.0-py3-none-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pypdfium2@5.16.0?file_name=pypdfium2-5.16.0-py3-none-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyproj@3.8.0?file_name=pyproj-3.8.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyproj@3.8.0?file_name=pyproj-3.8.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyzmq@27.3.0?file_name=pyzmq-27.3.0-cp312-abi3-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/pyzmq@27.3.0?file_name=pyzmq-27.3.0-cp312-abi3-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/rapidfuzz@4.0.1?file_name=rapidfuzz-4.0.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/rapidfuzz@4.0.1?file_name=rapidfuzz-4.0.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scikit_learn@1.10.0?file_name=scikit_learn-1.10.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scikit_learn@1.10.0?file_name=scikit_learn-1.10.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scipy@1.18.1?file_name=scipy-1.18.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scipy@1.18.1?file_name=scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scipy@1.18.1?file_name=scipy-1.18.1-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scipy@1.18.1?file_name=scipy-1.18.1-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scs@3.4.0?file_name=scs-3.4.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scs@3.4.0?file_name=scs-3.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/scs@3.4.0?file_name=scs-3.4.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/shapely@2.2.0?file_name=shapely-2.2.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/shapely@2.2.0?file_name=shapely-2.2.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/spacy@3.8.21?file_name=spacy-3.8.21-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/spacy@3.8.21?file_name=spacy-3.8.21-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/tables@3.11.1?file_name=tables-3.11.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-3r7g-mq96-7hhc"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/tables@3.11.1?file_name=tables-3.11.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": [
+      "GHSA-3r7g-mq96-7hhc"
+    ]
+  },
+  {
+    "purl": "pkg:pypi/thinc@10.0.0?file_name=thinc-10.0.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/thinc@10.0.0?file_name=thinc-10.0.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/tiktoken@0.14.0?file_name=tiktoken-0.14.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/tiktoken@0.14.0?file_name=tiktoken-0.14.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/ujson@6.1.0?file_name=ujson-6.1.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/ujson@6.1.0?file_name=ujson-6.1.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/xgboost@3.5.0?file_name=xgboost-3.5.0-py3-none-manylinux_2_28_aarch64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:pypi/xgboost@3.5.0?file_name=xgboost-3.5.0-py3-none-manylinux_2_28_x86_64.whl",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/bzip2-libs@1.0.6-28.el8_10",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:0925"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/cyrus-sasl-lib@2.1.27-6.el8_5",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/keyutils-libs@1.5.10-9.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/krb5-libs@1.18.2-34.el8_10",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2022:8637",
+      "ALSA-2023:2570",
+      "ALSA-2023:6699",
+      "ALSA-2024:6166",
+      "ALSA-2024:9331",
+      "ALSA-2024:9474",
+      "ALSA-2025:7067",
+      "ALSA-2025:9418",
+      "ALSA-2025:9430",
+      "ALSA-2026:104755",
+      "ALSA-2026:19145",
+      "ALSA-2026:19357",
+      "ALSA-2026:99624",
+      "ALSA-2026:99715"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libXau@1.0.9-3.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libcom_err@1.45.6-7.el8_10",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2022:8361"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libdrm@2.4.115-2.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libgfortran@8.5.0-28.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:89830",
+      "ALSA-2026:98115",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libgfortran@8.5.0-31.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libgomp@8.5.0-28.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:89830",
+      "ALSA-2026:98115",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libgomp@8.5.0-29.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:89830",
+      "ALSA-2026:98115",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libgomp@8.5.0-31.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libquadmath@8.5.0-28.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:89830",
+      "ALSA-2026:98115",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libquadmath@8.5.0-31.el8_10.alma.1",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2025:1346",
+      "ALSA-2026:98475",
+      "ALSA-2026:98524",
+      "ALSA-2026:98648"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libselinux@2.9-11.el8_10",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libxcb@1.13.1-1.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/libxcrypt@4.1.1-6.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/openblas@0.3.15-6.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/almalinux/openssl-libs@1.1.1k-17.el8_6",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2022:1065",
+      "ALSA-2022:5818",
+      "ALSA-2022:6224",
+      "ALSA-2022:7288",
+      "ALSA-2023:0946",
+      "ALSA-2023:1405",
+      "ALSA-2023:2523",
+      "ALSA-2023:3722",
+      "ALSA-2023:7877",
+      "ALSA-2024:0310",
+      "ALSA-2024:2447",
+      "ALSA-2024:6783",
+      "ALSA-2024:7848",
+      "ALSA-2024:9333",
+      "ALSA-2025:1330",
+      "ALSA-2025:21248",
+      "ALSA-2025:21255",
+      "ALSA-2026:0337",
+      "ALSA-2026:103486",
+      "ALSA-2026:111466",
+      "ALSA-2026:111468",
+      "ALSA-2026:1472",
+      "ALSA-2026:1473",
+      "ALSA-2026:19066",
+      "ALSA-2026:19218",
+      "ALSA-2026:22312",
+      "ALSA-2026:22314",
+      "ALSA-2026:25237",
+      "ALSA-2026:25239",
+      "ALSA-2026:26275",
+      "ALSA-2026:3042",
+      "ALSA-2026:38503",
+      "ALSA-2026:67154",
+      "ALSA-2026:67165",
+      "ALSA-2026:76918",
+      "ALSA-2026:77396",
+      "ALSA-2026:85968",
+      "ALSA-2026:98484",
+      "ALSA-2026:98588"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/pcre2@10.32-3.el8_6",
+    "origin": "component",
+    "recorded_ids": [
+      "ALSA-2026:81522",
+      "ALSA-2026:81532",
+      "ALSA-2026:81613"
+    ]
+  },
+  {
+    "purl": "pkg:rpm/almalinux/pcre@8.42-6.el8",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/cyrus-sasl-lib@2.1.26-24.el7_9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/keyutils-libs@1.5.8-3.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/libcom_err@1.42.9-19.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/libdrm@2.4.97-2.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/libgfortran@4.8.5-44.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/libquadmath@4.8.5-44.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/libselinux@2.5-15.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/openblas-threads@0.3.3-2.el7",
+    "origin": "component",
+    "recorded_ids": null
+  },
+  {
+    "purl": "pkg:rpm/centos/pcre@8.32-17.el7",
+    "origin": "component",
+    "recorded_ids": null
+  }
+]
